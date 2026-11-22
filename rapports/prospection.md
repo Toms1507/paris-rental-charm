@@ -1,42 +1,42 @@
-# Rapport de prospection — 2026-11-15
+# Rapport de prospection — 2026-11-22
 
 Généré automatiquement par scripts/rapport-prospection.mjs (lecture seule de la base).
 
 ## Réglages
 - Mode : auto, en pause : non, nouveaux contacts par jour : 30
-- Dernier passage : 2026-11-14T16:56:36.825+00:00
+- Dernier passage : 2026-11-21T16:52:39.504+00:00
 
 ```
-Répartition : parts ajustées aux réponses (bordeaux · agence immobilière ×3.0, disney · agence immobilière ×3.0, chartres · agence immobilière ×3.0)
-Réponses non reliées à une agence (à vérifier dans la boîte) : support@ovh.net — Re: Partenariat pour vos copropriétaires bailleurs ; support@ovh.net — Re: Re: Partenariat pour vos copropriétaires bailleurs ; w.ruciski@getmigoai.host — Re: All 20 Paris arrondissements and guest messages ; eden.liwer@lidacapital.fr — Re: Proposition de partenariat – Spinelle Conciergerie ; eden.liwer@lidacapital.fr — Re: Proposition de partenariat – Spinelle Conciergerie
+Répartition : parts ajustées aux réponses (chartres · agence immobilière ×3.0, disney · agence immobilière ×2.7, bordeaux · agence immobilière ×2.5)
+Réponses non reliées à une agence (à vérifier dans la boîte) : support@ovh.net — Re: Re: Partenariat pour vos copropriétaires bailleurs ; w.ruciski@getmigoai.host — Re: All 20 Paris arrondissements and guest messages ; eden.liwer@lidacapital.fr — Re: Proposition de partenariat – Spinelle Conciergerie ; eden.liwer@lidacapital.fr — Re: Proposition de partenariat – Spinelle Conciergerie ; m.zarkouna@groupemajoli.fr — RE: Et si votre futur site spinelleconciergerie.fr prenait vie aujourd’hui ? ; baptiste@photoimmo-pro.com — Re: Photos de vos logements à Paris
 Réponses détectées : 1, adresses invalides : 0
-Santé de l'adresse d'envoi : 2.9 % non remis, 1.2 % de désinscriptions sur 172 envois : bon
+Santé de l'adresse d'envoi : trop peu d'envois pour juger
 Serveur d'envoi momentanément saturé (451 : 451-Requested action aborted: local error in processing
-451 1M4K2r-1xSYAS0481-005ypd) après 0 envois : envois repris au passage suivant.
-Envoyés : 0 premiers messages, 5 relances (mode auto)
+451 1Mspy4-1yNao825iS-00wI3g) après 1 envois : envois repris au passage suivant.
+Envoyés : 1 premiers messages, 0 relances (mode auto)
 Contactés par formulaire : 0
 Prochain lot : 68 messages prêts et vérifiés pour 36 prévus
 Passage d'envoi seul (la préparation est faite par les passages complets).
 ```
 
 ## 7 derniers jours
-- Premiers messages envoyés : 169
-- Relances envoyées : 200
-- Réponses : 1
-- Partenaires : 0, refus : 0, désinscriptions : 2
-- Adresses non remises : 5 (3 %)
-- Désinscriptions : 1.2 %
-- Note moyenne des messages envoyés : 6.1/10
+- Premiers messages envoyés : 5
+- Relances envoyées : 172
+- Réponses : 0
+- Partenaires : 0, refus : 0, désinscriptions : 0
+- Adresses non remises : 0 (0 %)
+- Désinscriptions : 0 %
+- Note moyenne des messages envoyés : 6.0/10
 
 ## Depuis le début
-- Premiers messages envoyés : 675
-- Relances envoyées : 343
+- Premiers messages envoyés : 676
+- Relances envoyées : 331
 - Réponses : 6
-- Partenaires : 0, refus : 2, désinscriptions : 11
+- Partenaires : 0, refus : 2, désinscriptions : 12
 - Adresses non remises : 21 (3.1 %)
-- Désinscriptions : 1.6 %
+- Désinscriptions : 1.8 %
 - Note moyenne des messages envoyés : 6.1/10
-- Fiches au total : 4819, sans e-mail : 3085
+- Fiches au total : 4890, sans e-mail : 3145
 
 ## À vérifier (2)
 - Refusé par le serveur du destinataire (filtrage de l'expéditeur)  : 1
@@ -117,7 +117,7 @@ Par métier : agence immobilière 70
 70. Meilleurtaux.com — petite-couronne — agence immobilière — « Partenariat pour vos clients propriétaires »
 
 ## Formulaires de contact
-- Contactés par formulaire : 8
+- Contactés par formulaire : 9
 - Formulaires repérés en attente de message ou d'envoi : 0
 - Échecs : bouton d'envoi introuvable 19, envoi non confirmé par le site 8, champ obligatoire inconnu 8, test anti-robot 5, locator.click: Timeout 10000ms exceeded. 2
 
@@ -144,36 +144,36 @@ Par métier : agence immobilière 70
 - Paris-Neuilly Immobilier (paris) : mon-adresse@email.com — site https://www.parisneuillyimmobilier.com (site retrouvé)
 - Immobilière Convention (paris) : daguerre@immobiliere-convention.com — site http://www.immobiliere-convention.com (adresse de remplacement)
 
-## Sans e-mail (3085)
-- Avec site connu : 543, sans site : 2542, avec téléphone : 886, avec SIREN : 730
-- Réseaux : indépendant 2570, Century 21 139, Laforêt 103, Guy Hoquet 69, Stéphane Plaza Immobilier 36, ERA 32, Barnes 26, Orpi 23, Human Immobilier 22, Foncia 17, Square Habitat 11, Nestenn 7
+## Sans e-mail (3145)
+- Avec site connu : 546, sans site : 2599, avec téléphone : 890, avec SIREN : 785
+- Réseaux : indépendant 2630, Century 21 139, Laforêt 103, Guy Hoquet 69, Stéphane Plaza Immobilier 36, ERA 32, Barnes 26, Orpi 23, Human Immobilier 22, Foncia 17, Square Habitat 11, Nestenn 7
 - Exemples de sites sans e-mail trouvé : https://www.cb-immobilier-64.fr/ https://www.cabinetcourtois.com/ https://www.barnes-international.com/fr/agences/barnes-saint-germain-des-pres.html https://www.agenceavril.com/ https://www.my-apartment-in-paris.com/fr/ https://www.solesimmo.fr http://cannes.citya.com/ https://www.orpi.com/victorhugo https://www.barnes-international.com/ https://www.easy-immobilier.com/ https://squarehabitat.fr/ https://www.barnes-international.com/ https://www.barnes-international.com/ https://www.cove-immobilier.fr https://www.logih.fr
-- Réseaux des fiches sans site ni e-mail pas encore analysées : 
-- Fiches « nouveau » pas encore analysées : 0, dont sans site : 0
+- Réseaux des fiches sans site ni e-mail pas encore analysées : indépendant 3
+- Fiches « nouveau » pas encore analysées : 4, dont sans site : 3
 
 ## Par zone
 | | Envoyés | Réponses | Taux | Restants (nouveau) | Prêts | Erreurs |
 |---|---|---|---|---|---|---|
-| paris | 237 | 2 | 0.8 % | 41 | 88 | 0 |
-| petite-couronne | 129 | 0 | 0 % | 17 | 62 | 1 |
-| cote-azur | 140 | 0 | 0 % | 14 | 0 | 1 |
-| bordeaux | 61 | 2 | 3.3 % | 17 | 0 | 0 |
-| cote-basque-arcachon | 48 | 0 | 0 % | 12 | 4 | 0 |
-| versailles | 32 | 0 | 0 % | 15 | 0 | 0 |
+| paris | 237 | 2 | 0.8 % | 107 | 88 | 0 |
+| petite-couronne | 129 | 0 | 0 % | 44 | 62 | 1 |
+| cote-azur | 140 | 0 | 0 % | 72 | 0 | 1 |
+| bordeaux | 61 | 2 | 3.3 % | 21 | 0 | 0 |
+| cote-basque-arcachon | 48 | 0 | 0 % | 34 | 0 | 0 |
+| versailles | 32 | 0 | 0 % | 22 | 0 | 0 |
+| ski | 3 | 0 | 0 % | 3 | 0 | 0 |
 | disney | 12 | 1 | 8.3 % | 5 | 0 | 0 |
-| ski | 2 | 0 | 0 % | 0 | 0 | 0 |
-| roissy | 8 | 0 | 0 % | 1 | 0 | 0 |
+| roissy | 8 | 0 | 0 % | 3 | 0 | 0 |
 | chartres | 5 | 1 | 20 % | 0 | 0 | 0 |
 | cote-fleurie | 1 | 0 | 0 % | 0 | 0 | 0 |
 
 ## Par catégorie
 | | Envoyés | Réponses | Taux | Restants (nouveau) | Prêts | Erreurs |
 |---|---|---|---|---|---|---|
-| agence immobilière | 611 | 6 | 1 % | 115 | 154 | 2 |
-| promoteur immobilier | 16 | 0 | 0 % | 3 | 0 | 0 |
-| syndic ou administrateur de biens | 38 | 0 | 0 % | 3 | 0 | 0 |
+| agence immobilière | 611 | 6 | 1 % | 263 | 150 | 2 |
+| promoteur immobilier | 17 | 0 | 0 % | 7 | 0 | 0 |
+| syndic ou administrateur de biens | 38 | 0 | 0 % | 33 | 0 | 0 |
 | marchand de biens | 1 | 0 | 0 % | 0 | 0 | 0 |
-| conseiller en investissement ou gestion de patrimoine | 9 | 0 | 0 % | 1 | 0 | 0 |
+| conseiller en investissement ou gestion de patrimoine | 9 | 0 | 0 % | 8 | 0 | 0 |
 | société d'investissement immobilier | 0 | 0 | – | 0 | 0 | 0 |
 
 ## Messages qui ont obtenu une réponse (6)
@@ -519,6 +519,116 @@ Adresse vérifiée (accepte-tout) : contact@chlb.fr
 Rédaction refusée (règles non respectées (élément interdit « 1 » (aucun chiffre, prix, réglementation, jargon, point d'exclamation, formule finale ni signature) ; élément interdit « prix » (aucun chiffre, prix, réglementation, jargon, point d'exclamation, formule finale ni signature)))
 
 ## Échantillon de messages envoyés sans réponse
+### Agence Andernos Immobilier (cote-basque-arcachon, agence immobilière) — contacte
+Envoyé le 2026-11-21 — Bien hérité ou acheté pour investir, que le propriétaire ne sait pas quoi en faire (note 6/10)
+**Objet :** Proposition de partenariat – Spinelle Conciergerie
+
+Bonjour,
+
+Je m'appelle Tom, fondateur de Spinelle Conciergerie.
+
+Quand une famille hérite d'un appartement sur le Bassin, que lui conseillez-vous en attendant de décider : le vendre, le louer ou le garder ?
+
+Nous louons des logements meublés en courte durée et nous nous occupons de tout pour le propriétaire, sans qu'il ait rien à gérer au quotidien.
+
+Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons, et votre client reste le vôtre.
+
+Vous avez un dossier de ce genre en ce moment ?
+
+**Notes (réponses, erreurs) :**
+
+Catégorie : agence immobilière
+Nouvelle approche : déjà contacté le 2026-10-28, sans réponse
+
+---
+
+### Cimm Immobilier (cote-basque-arcachon, agence immobilière) — contacte, tél. +33 6 73 73 73 07
+Envoyé le 2026-11-20 — L'acheteur investisseur qui hésite faute de temps pour gérer son bien (note 6/10)
+**Objet :** Proposition de partenariat – Spinelle Conciergerie
+
+Bonjour,
+
+Je m'appelle Tom, fondateur de Spinelle Conciergerie.
+
+Un acheteur qui investit dans un appartement à Biarritz ou à Arcachon sans avoir le temps de gérer les voyageurs, c'est une situation qui revient souvent. Nous prenons tout en charge : l'annonce, les échanges avec les voyageurs, le linge et le ménage. Le propriétaire suit simplement ses revenus chaque mois.
+
+Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons, et votre client reste le vôtre. Je vous explique volontiers le détail.
+
+Vous avez un dossier de ce type en cours ?
+
+**Notes (réponses, erreurs) :**
+
+Catégorie : agence immobilière
+Nouvelle approche : déjà contacté le 2026-10-28, sans réponse
+
+---
+
+### Agence Donibane La Maison Basque (cote-basque-arcachon, agence immobilière) — contacte, tél. +33 5 59 54 91 59
+Envoyé le 2026-11-19 — L'acheteur de résidence secondaire qui hésite, faute de savoir qui s'occupera du bien quand il ne sera pas là (note 6/10)
+**Objet :** Partenariat apporteur d'affaires – Spinelle Conciergerie
+
+Bonjour,
+
+Je m'appelle Tom, fondateur de Spinelle Conciergerie. Je vous avais écrit il y a quelques semaines, je me permets de revenir vers vous plus simplement.
+
+Quand un acheteur de maison sur la côte ou au bassin d'Arcachon vous dit qu'il n'aura pas le temps de s'en occuper, que lui proposez-vous ? Nous louons ce type de bien en courte durée et nous gérons tout, de l'accueil des voyageurs au ménage.
+
+Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons. Son bien reste le sien, et vous restez son interlocuteur pour tout le reste.
+
+Vous avez un dossier comme ça en ce moment ?
+
+**Notes (réponses, erreurs) :**
+
+Catégorie : agence immobilière
+Message non conforme après deux essais : à rédiger à la main
+Réessai de rédaction
+Nouvelle approche : déjà contacté le 2026-10-27, sans réponse
+
+---
+
+### Laffontan Immobilier (cote-basque-arcachon, agence immobilière) — contacte, Caroline Zenoni (laffontan), tél. +33 6 60 29 45 65
+Envoyé le 2026-11-19 — L'acheteur investisseur qui hésite à signer faute de savoir qui gérera le bien, accroche sur la question posée directement au client (note 6/10)
+**Objet :** Partenariat apporteur d'affaires – Spinelle Conciergerie
+
+Bonjour Caroline,
+
+Je m'appelle Tom, fondateur de Spinelle Conciergerie. Sur la côte basque, un acheteur qui veut investir dans un appartement à louer se demande souvent qui s'occupera des voyageurs, du ménage et des réparations. Vous l'entendez sans doute régulièrement.
+
+Nous louons les logements meublés en courte durée et nous gérons tout pour le propriétaire, de l'annonce au ménage, pendant qu'il suit ses revenus chaque mois.
+
+Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons. Votre client reste le vôtre. Est-ce une question qui revient souvent chez vos acheteurs ?
+
+**Notes (réponses, erreurs) :**
+
+Catégorie : agence immobilière
+Nouvelle approche : déjà contacté le 2026-10-27, sans réponse
+
+---
+
+### Pluralis (ski, promoteur immobilier) — contacte, Charles Arathoon
+Envoyé le 2026-11-16 — Acquéreur du neuf qui hésite à signer faute de savoir qui gèrera son bien, ancré sur la promotion premium du groupe (note 6/10)
+**Objet :** Partenariat apporteur d'affaires – Spinelle Conciergerie
+
+Bonjour Charles,
+
+Je m'appelle Tom, fondateur de Spinelle Conciergerie.
+
+Sur vos programmes de promotion premium, un acquéreur vous a-t-il déjà dit qu'il aimerait louer son appartement aux skieurs, mais qu'il hésite à signer parce qu'il ne saurait pas qui s'en occuperait ?
+
+Nous louons son logement en courte durée et nous gérons tout à sa place, jusqu'à l'accueil des voyageurs à la remise des clés.
+
+Si vous nous recommandez un acquéreur ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons, et votre client reste le vôtre.
+
+Ça vous arrive sur un de vos programmes en ce moment ?
+
+**Notes (réponses, erreurs) :**
+
+Catégorie : promoteur immobilier
+Formulaire de contact : https://www.procivis-alpes-dauphine.fr/contact/
+Contacté par le formulaire du site le 2026-11-16
+
+---
+
 ### Actuel immobilier (paris, agence immobilière) — contacte
 Envoyé le 2026-11-14 — Le bien libéré après un bail, relouer ou passer en courte durée (note 7/10)
 **Objet :** Proposition de partenariat – Spinelle Conciergerie
@@ -627,111 +737,3 @@ Vous avez un dossier comme celui-là en ce moment ?
 **Notes (réponses, erreurs) :**
 
 Nouvelle approche : déjà contacté le 2026-10-27, sans réponse
-
----
-
-### Guy Hoquet (petite-couronne, agence immobilière) — contacte, tél. +33 1 41 38 00 00
-Envoyé le 2026-11-11 — La question directe au vendeur qui refuse de baisser (note 7/10)
-**Objet :** Partenariat apporteur d'affaires – Spinelle Conciergerie
-
-Bonjour,
-
-Je m'appelle Tom, fondateur de Spinelle Conciergerie.
-
-Quand un mandat dure et que le vendeur ne veut pas baisser, qu'est-ce qui le rassure le plus en attendant ? Dans nos échanges avec les propriétaires de la petite couronne, la location courte durée revient souvent : le bien continue de rapporter, et nous nous occupons de tout, de l'annonce au ménage.
-
-Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons, et votre client reste le vôtre. Je peux vous détailler la façon dont cela fonctionne. Avez-vous un mandat de ce type en ce moment ?
-
-**Notes (réponses, erreurs) :**
-
-Réseau : Guy Hoquet
-Adresse vérifiée (inconnue) : suresnes@guyhoquet.com
-
----
-
-### Lamirand & associés (paris, agence immobilière) — contacte
-Envoyé le 2026-11-11 — Le propriétaire dont le locataire part et qui parle d'essayer Airbnb (note 7/10)
-**Objet :** Lamirand & associés × Spinelle Conciergerie
-
-Bonjour,
-
-Je m'appelle Tom, fondateur de Spinelle Conciergerie.
-
-Quand un locataire vous annonce son départ, il arrive qu'un propriétaire vous dise : « Et si j'essayais Airbnb ? » Un propriétaire que vous risquez alors de perdre.
-
-Nous ne faisons que de la location courte durée, jamais de location classique ni de vente. Nous prenons tout en charge, de l'annonce à l'accueil des voyageurs, et le propriétaire n'a rien à faire.
-
-Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons. Votre client reste le vôtre, et vous restez son interlocuteur pour tout le reste.
-
-Ça vous arrive en ce moment avec l'un de vos propriétaires ?
-
-**Notes (réponses, erreurs) :**
-
-Site retrouvé et vérifié : https://www.lamirand-associes.fr
-Adresse vérifiée (inconnue) : lamirand@lamirand-associes.com
-
----
-
-### Leaseo (paris, agence immobilière) — contacte, tél. +33 1 80 96 03 00
-Envoyé le 2026-11-11 — Les entreprises qui envoient des expatriés en mission à Paris et leur cherchent un logement meublé, pour une recommandation réciproque (note 5/10)
-**Objet :** Partenariat pour vos clients propriétaires
-
-Bonjour,
-
-Je m'appelle Tom, fondateur de Spinelle Conciergerie.
-
-Quand une entreprise de vos clients envoie un expatrié à Paris pour plusieurs mois, comment lui trouve-t-elle un logement meublé sans bail classique ?
-
-Nous louons en courte durée des appartements à Paris et nous gérons tout pour le propriétaire : annonce, accueil des occupants, ménage, petites réparations.
-
-Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons. Son bien reste le sien, et nous ne faisons que de la courte durée, jamais de concurrence avec vous.
-
-Cette question revient-elle souvent chez vos clients entreprises ?
-
-**Notes (réponses, erreurs) :**
-
-Rédaction refusée (note trop basse (4/10))
-Adresse vérifiée (existe) : privacy@leaseo.fr
-
----
-
-### Un Appart en Ville (paris, agence immobilière) — contacte
-Envoyé le 2026-11-10 — Le propriétaire qui veut garder son bien et le faire travailler à distance (note 5/10)
-**Objet :** Proposition de partenariat – Spinelle Conciergerie
-
-Bonjour,
-
-Je m'appelle Tom, fondateur de Spinelle Conciergerie.
-
-Certains propriétaires veulent garder leur appartement parisien tout en le faisant travailler, sans avoir à le gérer depuis l'étranger.
-
-Nous louons ces biens en courte durée et nous nous occupons de tout : l'annonce, l'accueil des voyageurs, le linge et l'entretien.
-
-Si vous nous recommandez un client ou un contact qui veut louer son bien en courte durée, vous touchez une commission sur chaque logement que nous signons, et votre client reste le vôtre.
-
-Vous avez un dossier de ce type en ce moment ?
-
-**Notes (réponses, erreurs) :**
-
-Site retrouvé et vérifié : https://www.unappartenville.com
-Adresse vérifiée (existe) : info@unappartenville.com
-
----
-
-### H&B Immobilier (paris, agence immobilière) — contacte, tél. +33 1 77 37 24 45
-Envoyé le 2026-11-10 — Le propriétaire muté à l'étranger, sur le point de confier son bien à H&B (note 6/10)
-**Objet :** Proposition de partenariat – Spinelle Conciergerie
-
-Bonjour,
-
-Je m'appelle Tom, fondateur de Spinelle Conciergerie.
-
-Un client est muté à l'étranger et vous demande d'estimer ou de gérer son appartement parisien. Il hésite : le vendre, le louer à l'année, ou le laisser vide le temps de décider.
-
-Nous proposons une autre voie : louer le bien en courte durée et nous occuper de tout, jusqu'à l'accueil des voyageurs. Si vous nous recommandez un client ou un contact qui veut louer en courte durée, vous touchez une commission sur chaque logement que nous signons. Nous ne faisons que de la courte durée : votre client reste le vôtre, et vous restez son interlocuteur pour tout le reste.
-
-Un dossier de ce genre vous passe entre les mains en ce moment ?
-
-**Notes (réponses, erreurs) :**
-
-Adresse vérifiée (existe) : contact@hb-immobilier.com
