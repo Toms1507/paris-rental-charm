@@ -1,42 +1,37 @@
-# Rapport de prospection — 2026-11-22
+# Rapport de prospection — 2026-11-29
 
 Généré automatiquement par scripts/rapport-prospection.mjs (lecture seule de la base).
 
 ## Réglages
-- Mode : auto, en pause : non, nouveaux contacts par jour : 30
-- Dernier passage : 2026-11-21T16:52:39.504+00:00
+- Mode : auto, en pause : non, nouveaux contacts par jour : 50
+- Dernier passage : 2026-11-28T16:47:59.267+00:00
 
 ```
-Répartition : parts ajustées aux réponses (chartres · agence immobilière ×3.0, disney · agence immobilière ×2.7, bordeaux · agence immobilière ×2.5)
-Réponses non reliées à une agence (à vérifier dans la boîte) : support@ovh.net — Re: Re: Partenariat pour vos copropriétaires bailleurs ; w.ruciski@getmigoai.host — Re: All 20 Paris arrondissements and guest messages ; eden.liwer@lidacapital.fr — Re: Proposition de partenariat – Spinelle Conciergerie ; eden.liwer@lidacapital.fr — Re: Proposition de partenariat – Spinelle Conciergerie ; m.zarkouna@groupemajoli.fr — RE: Et si votre futur site spinelleconciergerie.fr prenait vie aujourd’hui ? ; baptiste@photoimmo-pro.com — Re: Photos de vos logements à Paris
-Réponses détectées : 1, adresses invalides : 0
-Santé de l'adresse d'envoi : trop peu d'envois pour juger
-Serveur d'envoi momentanément saturé (451 : 451-Requested action aborted: local error in processing
-451 1Mspy4-1yNao825iS-00wI3g) après 1 envois : envois repris au passage suivant.
-Envoyés : 1 premiers messages, 0 relances (mode auto)
+Répartition : parts ajustées aux réponses (chartres · agence immobilière ×2.5, disney · agence immobilière ×2.2, bordeaux · agence immobilière ×1.9)
+ALERTE : connexion à la boîte contact@spinelleconciergerie.fr refusée (authentication failed). Aucun e-mail envoyé ni réponse relevée : vérifier le mot de passe (secret SMTP_PASSWORD).
 Contactés par formulaire : 0
-Prochain lot : 68 messages prêts et vérifiés pour 36 prévus
+Prochain lot : 88 messages prêts et vérifiés pour 60 prévus
 Passage d'envoi seul (la préparation est faite par les passages complets).
 ```
 
 ## 7 derniers jours
-- Premiers messages envoyés : 5
-- Relances envoyées : 172
+- Premiers messages envoyés : 0
+- Relances envoyées : 0
 - Réponses : 0
 - Partenaires : 0, refus : 0, désinscriptions : 0
-- Adresses non remises : 0 (0 %)
-- Désinscriptions : 0 %
-- Note moyenne des messages envoyés : 6.0/10
+- Adresses non remises : 0 (–)
+- Désinscriptions : –
+- Note moyenne des messages envoyés : –/10
 
 ## Depuis le début
 - Premiers messages envoyés : 676
-- Relances envoyées : 331
+- Relances envoyées : 231
 - Réponses : 6
 - Partenaires : 0, refus : 2, désinscriptions : 12
 - Adresses non remises : 21 (3.1 %)
 - Désinscriptions : 1.8 %
 - Note moyenne des messages envoyés : 6.1/10
-- Fiches au total : 4890, sans e-mail : 3145
+- Fiches au total : 4970, sans e-mail : 3217
 
 ## À vérifier (2)
 - Refusé par le serveur du destinataire (filtrage de l'expéditeur)  : 1
@@ -118,7 +113,7 @@ Par métier : agence immobilière 70
 
 ## Formulaires de contact
 - Contactés par formulaire : 9
-- Formulaires repérés en attente de message ou d'envoi : 0
+- Formulaires repérés en attente de message ou d'envoi : 1
 - Échecs : bouton d'envoi introuvable 19, envoi non confirmé par le site 8, champ obligatoire inconnu 8, test anti-robot 5, locator.click: Timeout 10000ms exceeded. 2
 
 ## Adresses non remises (21)
@@ -144,36 +139,36 @@ Par métier : agence immobilière 70
 - Paris-Neuilly Immobilier (paris) : mon-adresse@email.com — site https://www.parisneuillyimmobilier.com (site retrouvé)
 - Immobilière Convention (paris) : daguerre@immobiliere-convention.com — site http://www.immobiliere-convention.com (adresse de remplacement)
 
-## Sans e-mail (3145)
-- Avec site connu : 546, sans site : 2599, avec téléphone : 890, avec SIREN : 785
-- Réseaux : indépendant 2630, Century 21 139, Laforêt 103, Guy Hoquet 69, Stéphane Plaza Immobilier 36, ERA 32, Barnes 26, Orpi 23, Human Immobilier 22, Foncia 17, Square Habitat 11, Nestenn 7
+## Sans e-mail (3217)
+- Avec site connu : 551, sans site : 2666, avec téléphone : 896, avec SIREN : 845
+- Réseaux : indépendant 2702, Century 21 139, Laforêt 103, Guy Hoquet 69, Stéphane Plaza Immobilier 36, ERA 32, Barnes 26, Orpi 23, Human Immobilier 22, Foncia 17, Square Habitat 11, Nestenn 7
 - Exemples de sites sans e-mail trouvé : https://www.cb-immobilier-64.fr/ https://www.cabinetcourtois.com/ https://www.barnes-international.com/fr/agences/barnes-saint-germain-des-pres.html https://www.agenceavril.com/ https://www.my-apartment-in-paris.com/fr/ https://www.solesimmo.fr http://cannes.citya.com/ https://www.orpi.com/victorhugo https://www.barnes-international.com/ https://www.easy-immobilier.com/ https://squarehabitat.fr/ https://www.barnes-international.com/ https://www.barnes-international.com/ https://www.cove-immobilier.fr https://www.logih.fr
-- Réseaux des fiches sans site ni e-mail pas encore analysées : indépendant 3
-- Fiches « nouveau » pas encore analysées : 4, dont sans site : 3
+- Réseaux des fiches sans site ni e-mail pas encore analysées : 
+- Fiches « nouveau » pas encore analysées : 0, dont sans site : 0
 
 ## Par zone
 | | Envoyés | Réponses | Taux | Restants (nouveau) | Prêts | Erreurs |
 |---|---|---|---|---|---|---|
-| paris | 237 | 2 | 0.8 % | 107 | 88 | 0 |
-| petite-couronne | 129 | 0 | 0 % | 44 | 62 | 1 |
-| cote-azur | 140 | 0 | 0 % | 72 | 0 | 1 |
+| paris | 237 | 2 | 0.8 % | 132 | 88 | 0 |
+| petite-couronne | 129 | 0 | 0 % | 68 | 62 | 1 |
+| cote-azur | 140 | 0 | 0 % | 122 | 0 | 1 |
 | bordeaux | 61 | 2 | 3.3 % | 21 | 0 | 0 |
-| cote-basque-arcachon | 48 | 0 | 0 % | 34 | 0 | 0 |
-| versailles | 32 | 0 | 0 % | 22 | 0 | 0 |
-| ski | 3 | 0 | 0 % | 3 | 0 | 0 |
+| cote-basque-arcachon | 48 | 0 | 0 % | 37 | 0 | 0 |
+| ski | 3 | 0 | 0 % | 5 | 0 | 0 |
+| versailles | 32 | 0 | 0 % | 24 | 0 | 0 |
 | disney | 12 | 1 | 8.3 % | 5 | 0 | 0 |
-| roissy | 8 | 0 | 0 % | 3 | 0 | 0 |
+| roissy | 8 | 0 | 0 % | 4 | 0 | 0 |
 | chartres | 5 | 1 | 20 % | 0 | 0 | 0 |
-| cote-fleurie | 1 | 0 | 0 % | 0 | 0 | 0 |
+| cote-fleurie | 1 | 0 | 0 % | 1 | 0 | 0 |
 
 ## Par catégorie
 | | Envoyés | Réponses | Taux | Restants (nouveau) | Prêts | Erreurs |
 |---|---|---|---|---|---|---|
-| agence immobilière | 611 | 6 | 1 % | 263 | 150 | 2 |
-| promoteur immobilier | 17 | 0 | 0 % | 7 | 0 | 0 |
+| agence immobilière | 611 | 6 | 1 % | 360 | 150 | 2 |
+| promoteur immobilier | 17 | 0 | 0 % | 16 | 0 | 0 |
 | syndic ou administrateur de biens | 38 | 0 | 0 % | 33 | 0 | 0 |
 | marchand de biens | 1 | 0 | 0 % | 0 | 0 | 0 |
-| conseiller en investissement ou gestion de patrimoine | 9 | 0 | 0 % | 8 | 0 | 0 |
+| conseiller en investissement ou gestion de patrimoine | 9 | 0 | 0 % | 10 | 0 | 0 |
 | société d'investissement immobilier | 0 | 0 | – | 0 | 0 | 0 |
 
 ## Messages qui ont obtenu une réponse (6)
