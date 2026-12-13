@@ -1,10 +1,10 @@
-# Rapport de prospection — 2026-12-06
+# Rapport de prospection — 2026-12-13
 
 Généré automatiquement par scripts/rapport-prospection.mjs (lecture seule de la base).
 
 ## Réglages
 - Mode : auto, en pause : non, nouveaux contacts par jour : 80
-- Dernier passage : 2026-12-05T16:47:58.117+00:00
+- Dernier passage : 2026-12-12T16:48:00.086+00:00
 
 ```
 Répartition : parts ajustées aux réponses (chartres · agence immobilière ×2.5, disney · agence immobilière ×2.2, bordeaux · agence immobilière ×1.9)
@@ -31,7 +31,7 @@ Passage d'envoi seul (la préparation est faite par les passages complets).
 - Adresses non remises : 21 (3.1 %)
 - Désinscriptions : 1.8 %
 - Note moyenne des messages envoyés : 6.1/10
-- Fiches au total : 5662, sans e-mail : 3785
+- Fiches au total : 6243, sans e-mail : 4341
 
 ## À vérifier (2)
 - Refusé par le serveur du destinataire (filtrage de l'expéditeur)  : 1
@@ -113,7 +113,7 @@ Par métier : agence immobilière 70
 
 ## Formulaires de contact
 - Contactés par formulaire : 9
-- Formulaires repérés en attente de message ou d'envoi : 6
+- Formulaires repérés en attente de message ou d'envoi : 8
 - Échecs : bouton d'envoi introuvable 19, envoi non confirmé par le site 8, champ obligatoire inconnu 8, test anti-robot 5, locator.click: Timeout 10000ms exceeded. 2
 
 ## Adresses non remises (21)
@@ -139,9 +139,9 @@ Par métier : agence immobilière 70
 - Paris-Neuilly Immobilier (paris) : mon-adresse@email.com — site https://www.parisneuillyimmobilier.com (site retrouvé)
 - Immobilière Convention (paris) : daguerre@immobiliere-convention.com — site http://www.immobiliere-convention.com (adresse de remplacement)
 
-## Sans e-mail (3785)
-- Avec site connu : 595, sans site : 3190, avec téléphone : 966, avec SIREN : 1191
-- Réseaux : indépendant 3246, Century 21 148, Laforêt 107, Guy Hoquet 72, Stéphane Plaza Immobilier 36, ERA 32, Barnes 27, Orpi 24, Human Immobilier 23, Foncia 17, Square Habitat 13, Nexity 7
+## Sans e-mail (4341)
+- Avec site connu : 599, sans site : 3742, avec téléphone : 969, avec SIREN : 1743
+- Réseaux : indépendant 3802, Century 21 148, Laforêt 107, Guy Hoquet 72, Stéphane Plaza Immobilier 36, ERA 32, Barnes 27, Orpi 24, Human Immobilier 23, Foncia 17, Square Habitat 13, Nexity 7
 - Exemples de sites sans e-mail trouvé : https://www.cb-immobilier-64.fr/ https://www.cabinetcourtois.com/ https://www.barnes-international.com/fr/agences/barnes-saint-germain-des-pres.html https://www.agenceavril.com/ https://www.my-apartment-in-paris.com/fr/ https://www.solesimmo.fr http://cannes.citya.com/ https://www.orpi.com/victorhugo https://www.barnes-international.com/ https://www.easy-immobilier.com/ https://squarehabitat.fr/ https://www.barnes-international.com/ https://www.barnes-international.com/ https://www.cove-immobilier.fr https://www.logih.fr
 - Réseaux des fiches sans site ni e-mail pas encore analysées : 
 - Fiches « nouveau » pas encore analysées : 0, dont sans site : 0
@@ -149,26 +149,26 @@ Par métier : agence immobilière 70
 ## Par zone
 | | Envoyés | Réponses | Taux | Restants (nouveau) | Prêts | Erreurs |
 |---|---|---|---|---|---|---|
-| paris | 237 | 2 | 0.8 % | 135 | 88 | 0 |
-| petite-couronne | 129 | 0 | 0 % | 73 | 62 | 1 |
-| cote-azur | 140 | 0 | 0 % | 128 | 0 | 1 |
+| paris | 237 | 2 | 0.8 % | 136 | 88 | 0 |
+| petite-couronne | 129 | 0 | 0 % | 77 | 62 | 1 |
+| cote-azur | 140 | 0 | 0 % | 135 | 0 | 1 |
+| ski | 3 | 0 | 0 % | 69 | 0 | 0 |
 | bordeaux | 61 | 2 | 3.3 % | 29 | 0 | 0 |
-| ski | 3 | 0 | 0 % | 66 | 0 | 0 |
 | cote-basque-arcachon | 48 | 0 | 0 % | 38 | 0 | 0 |
-| versailles | 32 | 0 | 0 % | 24 | 0 | 0 |
-| disney | 12 | 1 | 8.3 % | 3 | 0 | 0 |
-| cote-fleurie | 1 | 0 | 0 % | 34 | 0 | 0 |
+| versailles | 32 | 0 | 0 % | 28 | 0 | 0 |
+| disney | 12 | 1 | 8.3 % | 7 | 0 | 0 |
+| cote-fleurie | 1 | 0 | 0 % | 36 | 0 | 0 |
 | roissy | 8 | 0 | 0 % | 4 | 0 | 0 |
 | chartres | 5 | 1 | 20 % | 2 | 0 | 0 |
 
 ## Par catégorie
 | | Envoyés | Réponses | Taux | Restants (nouveau) | Prêts | Erreurs |
 |---|---|---|---|---|---|---|
-| agence immobilière | 611 | 6 | 1 % | 456 | 150 | 2 |
-| promoteur immobilier | 17 | 0 | 0 % | 24 | 0 | 0 |
-| marchand de biens | 1 | 0 | 0 % | 0 | 0 | 0 |
+| agence immobilière | 611 | 6 | 1 % | 458 | 150 | 2 |
+| promoteur immobilier | 17 | 0 | 0 % | 40 | 0 | 0 |
+| marchand de biens | 1 | 0 | 0 % | 3 | 0 | 0 |
 | syndic ou administrateur de biens | 38 | 0 | 0 % | 41 | 0 | 0 |
-| conseiller en investissement ou gestion de patrimoine | 9 | 0 | 0 % | 14 | 0 | 0 |
+| conseiller en investissement ou gestion de patrimoine | 9 | 0 | 0 % | 18 | 0 | 0 |
 | société d'investissement immobilier | 0 | 0 | – | 1 | 0 | 0 |
 
 ## Messages qui ont obtenu une réponse (6)
