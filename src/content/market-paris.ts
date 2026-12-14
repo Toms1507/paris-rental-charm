@@ -1753,642 +1753,6 @@ export const MARKET_PARIS = {
     },
     "priceSeasonSlope": 0.716,
     "seasonality": {
-      "FRC1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.464,
-            "price": 0.616
-          },
-          "2": {
-            "occupancy": 0.522,
-            "price": 0.658
-          },
-          "3": {
-            "occupancy": 0.537,
-            "price": 0.668
-          },
-          "4": {
-            "occupancy": 0.982,
-            "price": 0.987
-          },
-          "5": {
-            "occupancy": 1.245,
-            "price": 1.175
-          },
-          "6": {
-            "occupancy": 1.108,
-            "price": 1.077
-          },
-          "7": {
-            "occupancy": 1.727,
-            "price": 1.521
-          },
-          "8": {
-            "occupancy": 1.956,
-            "price": 1.684
-          },
-          "9": {
-            "occupancy": 0.993,
-            "price": 0.995
-          },
-          "10": {
-            "occupancy": 0.954,
-            "price": 0.967
-          },
-          "11": {
-            "occupancy": 0.656,
-            "price": 0.754
-          },
-          "12": {
-            "occupancy": 0.856,
-            "price": 0.897
-          }
-        }
-      },
-      "FRF2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.47,
-            "price": 0.621
-          },
-          "2": {
-            "occupancy": 0.531,
-            "price": 0.664
-          },
-          "3": {
-            "occupancy": 0.571,
-            "price": 0.693
-          },
-          "4": {
-            "occupancy": 1.035,
-            "price": 1.025
-          },
-          "5": {
-            "occupancy": 1.247,
-            "price": 1.177
-          },
-          "6": {
-            "occupancy": 1.132,
-            "price": 1.095
-          },
-          "7": {
-            "occupancy": 1.552,
-            "price": 1.395
-          },
-          "8": {
-            "occupancy": 1.692,
-            "price": 1.495
-          },
-          "9": {
-            "occupancy": 1.012,
-            "price": 1.009
-          },
-          "10": {
-            "occupancy": 1.071,
-            "price": 1.051
-          },
-          "11": {
-            "occupancy": 0.698,
-            "price": 0.784
-          },
-          "12": {
-            "occupancy": 0.989,
-            "price": 0.992
-          }
-        }
-      },
-      "FRD2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.416,
-            "price": 0.582
-          },
-          "2": {
-            "occupancy": 0.509,
-            "price": 0.648
-          },
-          "3": {
-            "occupancy": 0.516,
-            "price": 0.653
-          },
-          "4": {
-            "occupancy": 1.069,
-            "price": 1.049
-          },
-          "5": {
-            "occupancy": 1.203,
-            "price": 1.145
-          },
-          "6": {
-            "occupancy": 1.064,
-            "price": 1.046
-          },
-          "7": {
-            "occupancy": 1.868,
-            "price": 1.621
-          },
-          "8": {
-            "occupancy": 2.227,
-            "price": 1.879
-          },
-          "9": {
-            "occupancy": 0.869,
-            "price": 0.906
-          },
-          "10": {
-            "occupancy": 0.89,
-            "price": 0.921
-          },
-          "11": {
-            "occupancy": 0.572,
-            "price": 0.694
-          },
-          "12": {
-            "occupancy": 0.797,
-            "price": 0.855
-          }
-        }
-      },
-      "FRI1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.27,
-            "price": 0.477
-          },
-          "2": {
-            "occupancy": 0.339,
-            "price": 0.527
-          },
-          "3": {
-            "occupancy": 0.351,
-            "price": 0.535
-          },
-          "4": {
-            "occupancy": 0.786,
-            "price": 0.847
-          },
-          "5": {
-            "occupancy": 0.95,
-            "price": 0.964
-          },
-          "6": {
-            "occupancy": 1.008,
-            "price": 1.006
-          },
-          "7": {
-            "occupancy": 2.502,
-            "price": 2.075
-          },
-          "8": {
-            "occupancy": 3.401,
-            "price": 2.719
-          },
-          "9": {
-            "occupancy": 0.877,
-            "price": 0.912
-          },
-          "10": {
-            "occupancy": 0.633,
-            "price": 0.737
-          },
-          "11": {
-            "occupancy": 0.338,
-            "price": 0.526
-          },
-          "12": {
-            "occupancy": 0.546,
-            "price": 0.675
-          }
-        }
-      },
-      "FRY3": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.73,
-            "price": 0.807
-          },
-          "2": {
-            "occupancy": 0.957,
-            "price": 0.969
-          },
-          "3": {
-            "occupancy": 0.987,
-            "price": 0.991
-          },
-          "4": {
-            "occupancy": 0.891,
-            "price": 0.922
-          },
-          "5": {
-            "occupancy": 0.789,
-            "price": 0.849
-          },
-          "6": {
-            "occupancy": 0.749,
-            "price": 0.82
-          },
-          "7": {
-            "occupancy": 1.197,
-            "price": 1.141
-          },
-          "8": {
-            "occupancy": 1.489,
-            "price": 1.35
-          },
-          "9": {
-            "occupancy": 0.924,
-            "price": 0.946
-          },
-          "10": {
-            "occupancy": 1.254,
-            "price": 1.182
-          },
-          "11": {
-            "occupancy": 1.018,
-            "price": 1.013
-          },
-          "12": {
-            "occupancy": 1.014,
-            "price": 1.01
-          }
-        }
-      },
-      "FRI2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.394,
-            "price": 0.566
-          },
-          "2": {
-            "occupancy": 0.492,
-            "price": 0.636
-          },
-          "3": {
-            "occupancy": 0.519,
-            "price": 0.656
-          },
-          "4": {
-            "occupancy": 0.861,
-            "price": 0.9
-          },
-          "5": {
-            "occupancy": 1.084,
-            "price": 1.06
-          },
-          "6": {
-            "occupancy": 0.988,
-            "price": 0.991
-          },
-          "7": {
-            "occupancy": 1.969,
-            "price": 1.694
-          },
-          "8": {
-            "occupancy": 2.676,
-            "price": 2.2
-          },
-          "9": {
-            "occupancy": 0.85,
-            "price": 0.893
-          },
-          "10": {
-            "occupancy": 0.831,
-            "price": 0.879
-          },
-          "11": {
-            "occupancy": 0.547,
-            "price": 0.676
-          },
-          "12": {
-            "occupancy": 0.789,
-            "price": 0.849
-          }
-        }
-      },
-      "FRY2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 1.515,
-            "price": 1.369
-          },
-          "2": {
-            "occupancy": 1.703,
-            "price": 1.503
-          },
-          "3": {
-            "occupancy": 1.396,
-            "price": 1.284
-          },
-          "4": {
-            "occupancy": 1.325,
-            "price": 1.233
-          },
-          "5": {
-            "occupancy": 0.603,
-            "price": 0.716
-          },
-          "6": {
-            "occupancy": 0.442,
-            "price": 0.6
-          },
-          "7": {
-            "occupancy": 1.1,
-            "price": 1.072
-          },
-          "8": {
-            "occupancy": 1.061,
-            "price": 1.044
-          },
-          "9": {
-            "occupancy": 0.282,
-            "price": 0.486
-          },
-          "10": {
-            "occupancy": 0.559,
-            "price": 0.684
-          },
-          "11": {
-            "occupancy": 0.704,
-            "price": 0.788
-          },
-          "12": {
-            "occupancy": 1.31,
-            "price": 1.222
-          }
-        }
-      },
-      "FRD1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.267,
-            "price": 0.475
-          },
-          "2": {
-            "occupancy": 0.394,
-            "price": 0.566
-          },
-          "3": {
-            "occupancy": 0.37,
-            "price": 0.549
-          },
-          "4": {
-            "occupancy": 1.064,
-            "price": 1.046
-          },
-          "5": {
-            "occupancy": 1.246,
-            "price": 1.176
-          },
-          "6": {
-            "occupancy": 1.136,
-            "price": 1.097
-          },
-          "7": {
-            "occupancy": 2.188,
-            "price": 1.851
-          },
-          "8": {
-            "occupancy": 2.639,
-            "price": 2.174
-          },
-          "9": {
-            "occupancy": 0.841,
-            "price": 0.886
-          },
-          "10": {
-            "occupancy": 0.781,
-            "price": 0.843
-          },
-          "11": {
-            "occupancy": 0.411,
-            "price": 0.578
-          },
-          "12": {
-            "occupancy": 0.665,
-            "price": 0.76
-          }
-        }
-      },
-      "FRJ2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.646,
-            "price": 0.747
-          },
-          "2": {
-            "occupancy": 1.095,
-            "price": 1.068
-          },
-          "3": {
-            "occupancy": 0.668,
-            "price": 0.762
-          },
-          "4": {
-            "occupancy": 0.724,
-            "price": 0.802
-          },
-          "5": {
-            "occupancy": 0.837,
-            "price": 0.883
-          },
-          "6": {
-            "occupancy": 0.822,
-            "price": 0.873
-          },
-          "7": {
-            "occupancy": 1.783,
-            "price": 1.561
-          },
-          "8": {
-            "occupancy": 2.504,
-            "price": 2.077
-          },
-          "9": {
-            "occupancy": 0.731,
-            "price": 0.807
-          },
-          "10": {
-            "occupancy": 0.732,
-            "price": 0.808
-          },
-          "11": {
-            "occupancy": 0.458,
-            "price": 0.612
-          },
-          "12": {
-            "occupancy": 1.0,
-            "price": 1.0
-          }
-        }
-      },
-      "FRK2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 1.138,
-            "price": 1.099
-          },
-          "2": {
-            "occupancy": 1.679,
-            "price": 1.486
-          },
-          "3": {
-            "occupancy": 1.097,
-            "price": 1.069
-          },
-          "4": {
-            "occupancy": 0.72,
-            "price": 0.8
-          },
-          "5": {
-            "occupancy": 0.643,
-            "price": 0.744
-          },
-          "6": {
-            "occupancy": 0.761,
-            "price": 0.829
-          },
-          "7": {
-            "occupancy": 1.422,
-            "price": 1.302
-          },
-          "8": {
-            "occupancy": 1.761,
-            "price": 1.545
-          },
-          "9": {
-            "occupancy": 0.603,
-            "price": 0.716
-          },
-          "10": {
-            "occupancy": 0.534,
-            "price": 0.666
-          },
-          "11": {
-            "occupancy": 0.395,
-            "price": 0.567
-          },
-          "12": {
-            "occupancy": 1.247,
-            "price": 1.177
-          }
-        }
-      },
-      "FRH0": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.279,
-            "price": 0.484
-          },
-          "2": {
-            "occupancy": 0.367,
-            "price": 0.547
-          },
-          "3": {
-            "occupancy": 0.37,
-            "price": 0.549
-          },
-          "4": {
-            "occupancy": 0.95,
-            "price": 0.964
-          },
-          "5": {
-            "occupancy": 1.087,
-            "price": 1.062
-          },
-          "6": {
-            "occupancy": 1.06,
-            "price": 1.043
-          },
-          "7": {
-            "occupancy": 2.28,
-            "price": 1.916
-          },
-          "8": {
-            "occupancy": 3.018,
-            "price": 2.445
-          },
-          "9": {
-            "occupancy": 0.908,
-            "price": 0.934
-          },
-          "10": {
-            "occupancy": 0.712,
-            "price": 0.794
-          },
-          "11": {
-            "occupancy": 0.36,
-            "price": 0.542
-          },
-          "12": {
-            "occupancy": 0.61,
-            "price": 0.721
-          }
-        }
-      },
-      "FRG0": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.347,
-            "price": 0.532
-          },
-          "2": {
-            "occupancy": 0.41,
-            "price": 0.578
-          },
-          "3": {
-            "occupancy": 0.429,
-            "price": 0.591
-          },
-          "4": {
-            "occupancy": 0.933,
-            "price": 0.952
-          },
-          "5": {
-            "occupancy": 1.157,
-            "price": 1.112
-          },
-          "6": {
-            "occupancy": 1.127,
-            "price": 1.091
-          },
-          "7": {
-            "occupancy": 2.101,
-            "price": 1.788
-          },
-          "8": {
-            "occupancy": 2.766,
-            "price": 2.264
-          },
-          "9": {
-            "occupancy": 0.831,
-            "price": 0.879
-          },
-          "10": {
-            "occupancy": 0.791,
-            "price": 0.85
-          },
-          "11": {
-            "occupancy": 0.466,
-            "price": 0.618
-          },
-          "12": {
-            "occupancy": 0.642,
-            "price": 0.744
-          }
-        }
-      },
       "FRY4": {
         "year": "2025",
         "months": {
@@ -2439,165 +1803,6 @@ export const MARKET_PARIS = {
           "12": {
             "occupancy": 1.15,
             "price": 1.107
-          }
-        }
-      },
-      "FRM0": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.041,
-            "price": 0.313
-          },
-          "2": {
-            "occupancy": 0.056,
-            "price": 0.324
-          },
-          "3": {
-            "occupancy": 0.069,
-            "price": 0.333
-          },
-          "4": {
-            "occupancy": 0.625,
-            "price": 0.732
-          },
-          "5": {
-            "occupancy": 0.84,
-            "price": 0.885
-          },
-          "6": {
-            "occupancy": 1.574,
-            "price": 1.411
-          },
-          "7": {
-            "occupancy": 2.952,
-            "price": 2.398
-          },
-          "8": {
-            "occupancy": 3.48,
-            "price": 2.776
-          },
-          "9": {
-            "occupancy": 1.489,
-            "price": 1.35
-          },
-          "10": {
-            "occupancy": 0.715,
-            "price": 0.796
-          },
-          "11": {
-            "occupancy": 0.068,
-            "price": 0.333
-          },
-          "12": {
-            "occupancy": 0.091,
-            "price": 0.349
-          }
-        }
-      },
-      "FRE2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.444,
-            "price": 0.602
-          },
-          "2": {
-            "occupancy": 0.532,
-            "price": 0.665
-          },
-          "3": {
-            "occupancy": 0.536,
-            "price": 0.668
-          },
-          "4": {
-            "occupancy": 1.188,
-            "price": 1.135
-          },
-          "5": {
-            "occupancy": 1.249,
-            "price": 1.178
-          },
-          "6": {
-            "occupancy": 1.11,
-            "price": 1.079
-          },
-          "7": {
-            "occupancy": 1.645,
-            "price": 1.462
-          },
-          "8": {
-            "occupancy": 1.934,
-            "price": 1.669
-          },
-          "9": {
-            "occupancy": 0.914,
-            "price": 0.938
-          },
-          "10": {
-            "occupancy": 0.944,
-            "price": 0.96
-          },
-          "11": {
-            "occupancy": 0.596,
-            "price": 0.711
-          },
-          "12": {
-            "occupancy": 0.906,
-            "price": 0.933
-          }
-        }
-      },
-      "FRL0": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.359,
-            "price": 0.541
-          },
-          "2": {
-            "occupancy": 0.549,
-            "price": 0.677
-          },
-          "3": {
-            "occupancy": 0.451,
-            "price": 0.607
-          },
-          "4": {
-            "occupancy": 0.806,
-            "price": 0.861
-          },
-          "5": {
-            "occupancy": 0.998,
-            "price": 0.999
-          },
-          "6": {
-            "occupancy": 1.275,
-            "price": 1.197
-          },
-          "7": {
-            "occupancy": 2.296,
-            "price": 1.928
-          },
-          "8": {
-            "occupancy": 2.718,
-            "price": 2.23
-          },
-          "9": {
-            "occupancy": 1.027,
-            "price": 1.019
-          },
-          "10": {
-            "occupancy": 0.692,
-            "price": 0.779
-          },
-          "11": {
-            "occupancy": 0.293,
-            "price": 0.494
-          },
-          "12": {
-            "occupancy": 0.537,
-            "price": 0.668
           }
         }
       },
@@ -2654,215 +1859,56 @@ export const MARKET_PARIS = {
           }
         }
       },
-      "FRI3": {
+      "FRB0": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.286,
-            "price": 0.489
+            "occupancy": 0.413,
+            "price": 0.58
           },
           "2": {
-            "occupancy": 0.379,
-            "price": 0.555
+            "occupancy": 0.504,
+            "price": 0.645
           },
           "3": {
-            "occupancy": 0.4,
-            "price": 0.57
+            "occupancy": 0.532,
+            "price": 0.665
           },
           "4": {
-            "occupancy": 0.969,
-            "price": 0.978
+            "occupancy": 1.137,
+            "price": 1.098
           },
           "5": {
-            "occupancy": 1.083,
-            "price": 1.059
+            "occupancy": 1.296,
+            "price": 1.212
           },
           "6": {
-            "occupancy": 0.986,
-            "price": 0.99
+            "occupancy": 1.088,
+            "price": 1.063
           },
           "7": {
-            "occupancy": 2.336,
-            "price": 1.957
+            "occupancy": 1.692,
+            "price": 1.495
           },
           "8": {
-            "occupancy": 3.125,
-            "price": 2.521
+            "occupancy": 2.022,
+            "price": 1.732
           },
           "9": {
-            "occupancy": 0.808,
-            "price": 0.863
+            "occupancy": 0.906,
+            "price": 0.933
           },
           "10": {
-            "occupancy": 0.679,
-            "price": 0.77
+            "occupancy": 0.984,
+            "price": 0.989
           },
           "11": {
-            "occupancy": 0.385,
-            "price": 0.56
+            "occupancy": 0.59,
+            "price": 0.706
           },
           "12": {
-            "occupancy": 0.566,
-            "price": 0.689
-          }
-        }
-      },
-      "FRF1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.421,
-            "price": 0.585
-          },
-          "2": {
-            "occupancy": 0.449,
-            "price": 0.605
-          },
-          "3": {
-            "occupancy": 0.472,
-            "price": 0.622
-          },
-          "4": {
-            "occupancy": 1.004,
-            "price": 1.003
-          },
-          "5": {
-            "occupancy": 1.029,
-            "price": 1.021
-          },
-          "6": {
-            "occupancy": 0.995,
-            "price": 0.996
-          },
-          "7": {
-            "occupancy": 1.357,
-            "price": 1.256
-          },
-          "8": {
-            "occupancy": 1.542,
-            "price": 1.388
-          },
-          "9": {
-            "occupancy": 0.859,
-            "price": 0.899
-          },
-          "10": {
-            "occupancy": 1.022,
-            "price": 1.016
-          },
-          "11": {
-            "occupancy": 0.782,
-            "price": 0.844
-          },
-          "12": {
-            "occupancy": 2.068,
-            "price": 1.765
-          }
-        }
-      },
-      "FRF3": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.649,
-            "price": 0.749
-          },
-          "2": {
-            "occupancy": 0.962,
-            "price": 0.973
-          },
-          "3": {
-            "occupancy": 0.552,
-            "price": 0.679
-          },
-          "4": {
-            "occupancy": 0.966,
-            "price": 0.976
-          },
-          "5": {
-            "occupancy": 1.041,
-            "price": 1.029
-          },
-          "6": {
-            "occupancy": 0.991,
-            "price": 0.994
-          },
-          "7": {
-            "occupancy": 1.442,
-            "price": 1.316
-          },
-          "8": {
-            "occupancy": 1.749,
-            "price": 1.536
-          },
-          "9": {
-            "occupancy": 0.796,
-            "price": 0.854
-          },
-          "10": {
-            "occupancy": 0.91,
-            "price": 0.936
-          },
-          "11": {
-            "occupancy": 0.581,
-            "price": 0.7
-          },
-          "12": {
-            "occupancy": 1.361,
-            "price": 1.258
-          }
-        }
-      },
-      "FR10": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.719,
-            "price": 0.799
-          },
-          "2": {
-            "occupancy": 0.682,
-            "price": 0.772
-          },
-          "3": {
-            "occupancy": 0.829,
-            "price": 0.878
-          },
-          "4": {
-            "occupancy": 1.187,
-            "price": 1.134
-          },
-          "5": {
-            "occupancy": 1.123,
-            "price": 1.088
-          },
-          "6": {
-            "occupancy": 1.277,
-            "price": 1.198
-          },
-          "7": {
-            "occupancy": 1.234,
-            "price": 1.168
-          },
-          "8": {
-            "occupancy": 1.086,
-            "price": 1.062
-          },
-          "9": {
-            "occupancy": 1.003,
-            "price": 1.002
-          },
-          "10": {
-            "occupancy": 1.118,
-            "price": 1.084
-          },
-          "11": {
-            "occupancy": 0.777,
-            "price": 0.84
-          },
-          "12": {
-            "occupancy": 0.964,
-            "price": 0.974
+            "occupancy": 0.835,
+            "price": 0.882
           }
         }
       },
@@ -2972,109 +2018,480 @@ export const MARKET_PARIS = {
           }
         }
       },
-      "FRB0": {
+      "FRI1": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.413,
-            "price": 0.58
+            "occupancy": 0.27,
+            "price": 0.477
           },
           "2": {
-            "occupancy": 0.504,
-            "price": 0.645
+            "occupancy": 0.339,
+            "price": 0.527
           },
           "3": {
-            "occupancy": 0.532,
-            "price": 0.665
+            "occupancy": 0.351,
+            "price": 0.535
           },
           "4": {
-            "occupancy": 1.137,
-            "price": 1.098
+            "occupancy": 0.786,
+            "price": 0.847
           },
           "5": {
-            "occupancy": 1.296,
-            "price": 1.212
+            "occupancy": 0.95,
+            "price": 0.964
           },
           "6": {
-            "occupancy": 1.088,
-            "price": 1.063
+            "occupancy": 1.008,
+            "price": 1.006
           },
           "7": {
-            "occupancy": 1.692,
-            "price": 1.495
+            "occupancy": 2.502,
+            "price": 2.075
           },
           "8": {
-            "occupancy": 2.022,
-            "price": 1.732
+            "occupancy": 3.401,
+            "price": 2.719
           },
           "9": {
-            "occupancy": 0.906,
-            "price": 0.933
+            "occupancy": 0.877,
+            "price": 0.912
           },
           "10": {
-            "occupancy": 0.984,
-            "price": 0.989
+            "occupancy": 0.633,
+            "price": 0.737
           },
           "11": {
-            "occupancy": 0.59,
-            "price": 0.706
+            "occupancy": 0.338,
+            "price": 0.526
           },
           "12": {
-            "occupancy": 0.835,
-            "price": 0.882
+            "occupancy": 0.546,
+            "price": 0.675
           }
         }
       },
-      "FRY5": {
+      "FRH0": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.62,
-            "price": 0.728
+            "occupancy": 0.279,
+            "price": 0.484
           },
           "2": {
-            "occupancy": 0.7,
-            "price": 0.785
+            "occupancy": 0.367,
+            "price": 0.547
           },
           "3": {
-            "occupancy": 0.669,
-            "price": 0.763
+            "occupancy": 0.37,
+            "price": 0.549
           },
           "4": {
-            "occupancy": 0.927,
-            "price": 0.948
+            "occupancy": 0.95,
+            "price": 0.964
           },
           "5": {
-            "occupancy": 1.065,
-            "price": 1.047
+            "occupancy": 1.087,
+            "price": 1.062
           },
           "6": {
-            "occupancy": 0.919,
-            "price": 0.942
+            "occupancy": 1.06,
+            "price": 1.043
           },
           "7": {
-            "occupancy": 1.044,
-            "price": 1.032
+            "occupancy": 2.28,
+            "price": 1.916
           },
           "8": {
-            "occupancy": 1.214,
-            "price": 1.153
+            "occupancy": 3.018,
+            "price": 2.445
           },
           "9": {
-            "occupancy": 1.046,
-            "price": 1.033
+            "occupancy": 0.908,
+            "price": 0.934
           },
           "10": {
-            "occupancy": 1.255,
-            "price": 1.183
+            "occupancy": 0.712,
+            "price": 0.794
           },
           "11": {
-            "occupancy": 1.353,
-            "price": 1.253
+            "occupancy": 0.36,
+            "price": 0.542
           },
           "12": {
-            "occupancy": 1.187,
-            "price": 1.134
+            "occupancy": 0.61,
+            "price": 0.721
+          }
+        }
+      },
+      "FRF3": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.649,
+            "price": 0.749
+          },
+          "2": {
+            "occupancy": 0.962,
+            "price": 0.973
+          },
+          "3": {
+            "occupancy": 0.552,
+            "price": 0.679
+          },
+          "4": {
+            "occupancy": 0.966,
+            "price": 0.976
+          },
+          "5": {
+            "occupancy": 1.041,
+            "price": 1.029
+          },
+          "6": {
+            "occupancy": 0.991,
+            "price": 0.994
+          },
+          "7": {
+            "occupancy": 1.442,
+            "price": 1.316
+          },
+          "8": {
+            "occupancy": 1.749,
+            "price": 1.536
+          },
+          "9": {
+            "occupancy": 0.796,
+            "price": 0.854
+          },
+          "10": {
+            "occupancy": 0.91,
+            "price": 0.936
+          },
+          "11": {
+            "occupancy": 0.581,
+            "price": 0.7
+          },
+          "12": {
+            "occupancy": 1.361,
+            "price": 1.258
+          }
+        }
+      },
+      "FRE2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.444,
+            "price": 0.602
+          },
+          "2": {
+            "occupancy": 0.532,
+            "price": 0.665
+          },
+          "3": {
+            "occupancy": 0.536,
+            "price": 0.668
+          },
+          "4": {
+            "occupancy": 1.188,
+            "price": 1.135
+          },
+          "5": {
+            "occupancy": 1.249,
+            "price": 1.178
+          },
+          "6": {
+            "occupancy": 1.11,
+            "price": 1.079
+          },
+          "7": {
+            "occupancy": 1.645,
+            "price": 1.462
+          },
+          "8": {
+            "occupancy": 1.934,
+            "price": 1.669
+          },
+          "9": {
+            "occupancy": 0.914,
+            "price": 0.938
+          },
+          "10": {
+            "occupancy": 0.944,
+            "price": 0.96
+          },
+          "11": {
+            "occupancy": 0.596,
+            "price": 0.711
+          },
+          "12": {
+            "occupancy": 0.906,
+            "price": 0.933
+          }
+        }
+      },
+      "FRJ2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.646,
+            "price": 0.747
+          },
+          "2": {
+            "occupancy": 1.095,
+            "price": 1.068
+          },
+          "3": {
+            "occupancy": 0.668,
+            "price": 0.762
+          },
+          "4": {
+            "occupancy": 0.724,
+            "price": 0.802
+          },
+          "5": {
+            "occupancy": 0.837,
+            "price": 0.883
+          },
+          "6": {
+            "occupancy": 0.822,
+            "price": 0.873
+          },
+          "7": {
+            "occupancy": 1.783,
+            "price": 1.561
+          },
+          "8": {
+            "occupancy": 2.504,
+            "price": 2.077
+          },
+          "9": {
+            "occupancy": 0.731,
+            "price": 0.807
+          },
+          "10": {
+            "occupancy": 0.732,
+            "price": 0.808
+          },
+          "11": {
+            "occupancy": 0.458,
+            "price": 0.612
+          },
+          "12": {
+            "occupancy": 1.0,
+            "price": 1.0
+          }
+        }
+      },
+      "FRF1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.421,
+            "price": 0.585
+          },
+          "2": {
+            "occupancy": 0.449,
+            "price": 0.605
+          },
+          "3": {
+            "occupancy": 0.472,
+            "price": 0.622
+          },
+          "4": {
+            "occupancy": 1.004,
+            "price": 1.003
+          },
+          "5": {
+            "occupancy": 1.029,
+            "price": 1.021
+          },
+          "6": {
+            "occupancy": 0.995,
+            "price": 0.996
+          },
+          "7": {
+            "occupancy": 1.357,
+            "price": 1.256
+          },
+          "8": {
+            "occupancy": 1.542,
+            "price": 1.388
+          },
+          "9": {
+            "occupancy": 0.859,
+            "price": 0.899
+          },
+          "10": {
+            "occupancy": 1.022,
+            "price": 1.016
+          },
+          "11": {
+            "occupancy": 0.782,
+            "price": 0.844
+          },
+          "12": {
+            "occupancy": 2.068,
+            "price": 1.765
+          }
+        }
+      },
+      "FRY1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 1.61,
+            "price": 1.437
+          },
+          "2": {
+            "occupancy": 1.734,
+            "price": 1.526
+          },
+          "3": {
+            "occupancy": 1.486,
+            "price": 1.348
+          },
+          "4": {
+            "occupancy": 1.371,
+            "price": 1.266
+          },
+          "5": {
+            "occupancy": 0.626,
+            "price": 0.732
+          },
+          "6": {
+            "occupancy": 0.514,
+            "price": 0.652
+          },
+          "7": {
+            "occupancy": 1.023,
+            "price": 1.016
+          },
+          "8": {
+            "occupancy": 0.922,
+            "price": 0.944
+          },
+          "9": {
+            "occupancy": 0.266,
+            "price": 0.474
+          },
+          "10": {
+            "occupancy": 0.461,
+            "price": 0.614
+          },
+          "11": {
+            "occupancy": 0.708,
+            "price": 0.791
+          },
+          "12": {
+            "occupancy": 1.279,
+            "price": 1.2
+          }
+        }
+      },
+      "FRY3": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.73,
+            "price": 0.807
+          },
+          "2": {
+            "occupancy": 0.957,
+            "price": 0.969
+          },
+          "3": {
+            "occupancy": 0.987,
+            "price": 0.991
+          },
+          "4": {
+            "occupancy": 0.891,
+            "price": 0.922
+          },
+          "5": {
+            "occupancy": 0.789,
+            "price": 0.849
+          },
+          "6": {
+            "occupancy": 0.749,
+            "price": 0.82
+          },
+          "7": {
+            "occupancy": 1.197,
+            "price": 1.141
+          },
+          "8": {
+            "occupancy": 1.489,
+            "price": 1.35
+          },
+          "9": {
+            "occupancy": 0.924,
+            "price": 0.946
+          },
+          "10": {
+            "occupancy": 1.254,
+            "price": 1.182
+          },
+          "11": {
+            "occupancy": 1.018,
+            "price": 1.013
+          },
+          "12": {
+            "occupancy": 1.014,
+            "price": 1.01
+          }
+        }
+      },
+      "FRI3": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.286,
+            "price": 0.489
+          },
+          "2": {
+            "occupancy": 0.379,
+            "price": 0.555
+          },
+          "3": {
+            "occupancy": 0.4,
+            "price": 0.57
+          },
+          "4": {
+            "occupancy": 0.969,
+            "price": 0.978
+          },
+          "5": {
+            "occupancy": 1.083,
+            "price": 1.059
+          },
+          "6": {
+            "occupancy": 0.986,
+            "price": 0.99
+          },
+          "7": {
+            "occupancy": 2.336,
+            "price": 1.957
+          },
+          "8": {
+            "occupancy": 3.125,
+            "price": 2.521
+          },
+          "9": {
+            "occupancy": 0.808,
+            "price": 0.863
+          },
+          "10": {
+            "occupancy": 0.679,
+            "price": 0.77
+          },
+          "11": {
+            "occupancy": 0.385,
+            "price": 0.56
+          },
+          "12": {
+            "occupancy": 0.566,
+            "price": 0.689
           }
         }
       },
@@ -3131,56 +2548,639 @@ export const MARKET_PARIS = {
           }
         }
       },
-      "FRY1": {
+      "FRY5": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 1.61,
-            "price": 1.437
+            "occupancy": 0.62,
+            "price": 0.728
           },
           "2": {
-            "occupancy": 1.734,
-            "price": 1.526
+            "occupancy": 0.7,
+            "price": 0.785
           },
           "3": {
-            "occupancy": 1.486,
-            "price": 1.348
+            "occupancy": 0.669,
+            "price": 0.763
           },
           "4": {
-            "occupancy": 1.371,
-            "price": 1.266
+            "occupancy": 0.927,
+            "price": 0.948
           },
           "5": {
-            "occupancy": 0.626,
-            "price": 0.732
+            "occupancy": 1.065,
+            "price": 1.047
           },
           "6": {
-            "occupancy": 0.514,
-            "price": 0.652
+            "occupancy": 0.919,
+            "price": 0.942
           },
           "7": {
-            "occupancy": 1.023,
-            "price": 1.016
+            "occupancy": 1.044,
+            "price": 1.032
           },
           "8": {
-            "occupancy": 0.922,
-            "price": 0.944
+            "occupancy": 1.214,
+            "price": 1.153
           },
           "9": {
-            "occupancy": 0.266,
-            "price": 0.474
+            "occupancy": 1.046,
+            "price": 1.033
           },
           "10": {
-            "occupancy": 0.461,
-            "price": 0.614
+            "occupancy": 1.255,
+            "price": 1.183
           },
           "11": {
-            "occupancy": 0.708,
-            "price": 0.791
+            "occupancy": 1.353,
+            "price": 1.253
           },
           "12": {
-            "occupancy": 1.279,
-            "price": 1.2
+            "occupancy": 1.187,
+            "price": 1.134
+          }
+        }
+      },
+      "FRM0": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.041,
+            "price": 0.313
+          },
+          "2": {
+            "occupancy": 0.056,
+            "price": 0.324
+          },
+          "3": {
+            "occupancy": 0.069,
+            "price": 0.333
+          },
+          "4": {
+            "occupancy": 0.625,
+            "price": 0.732
+          },
+          "5": {
+            "occupancy": 0.84,
+            "price": 0.885
+          },
+          "6": {
+            "occupancy": 1.574,
+            "price": 1.411
+          },
+          "7": {
+            "occupancy": 2.952,
+            "price": 2.398
+          },
+          "8": {
+            "occupancy": 3.48,
+            "price": 2.776
+          },
+          "9": {
+            "occupancy": 1.489,
+            "price": 1.35
+          },
+          "10": {
+            "occupancy": 0.715,
+            "price": 0.796
+          },
+          "11": {
+            "occupancy": 0.068,
+            "price": 0.333
+          },
+          "12": {
+            "occupancy": 0.091,
+            "price": 0.349
+          }
+        }
+      },
+      "FRF2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.47,
+            "price": 0.621
+          },
+          "2": {
+            "occupancy": 0.531,
+            "price": 0.664
+          },
+          "3": {
+            "occupancy": 0.571,
+            "price": 0.693
+          },
+          "4": {
+            "occupancy": 1.035,
+            "price": 1.025
+          },
+          "5": {
+            "occupancy": 1.247,
+            "price": 1.177
+          },
+          "6": {
+            "occupancy": 1.132,
+            "price": 1.095
+          },
+          "7": {
+            "occupancy": 1.552,
+            "price": 1.395
+          },
+          "8": {
+            "occupancy": 1.692,
+            "price": 1.495
+          },
+          "9": {
+            "occupancy": 1.012,
+            "price": 1.009
+          },
+          "10": {
+            "occupancy": 1.071,
+            "price": 1.051
+          },
+          "11": {
+            "occupancy": 0.698,
+            "price": 0.784
+          },
+          "12": {
+            "occupancy": 0.989,
+            "price": 0.992
+          }
+        }
+      },
+      "FR10": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.719,
+            "price": 0.799
+          },
+          "2": {
+            "occupancy": 0.682,
+            "price": 0.772
+          },
+          "3": {
+            "occupancy": 0.829,
+            "price": 0.878
+          },
+          "4": {
+            "occupancy": 1.187,
+            "price": 1.134
+          },
+          "5": {
+            "occupancy": 1.123,
+            "price": 1.088
+          },
+          "6": {
+            "occupancy": 1.277,
+            "price": 1.198
+          },
+          "7": {
+            "occupancy": 1.234,
+            "price": 1.168
+          },
+          "8": {
+            "occupancy": 1.086,
+            "price": 1.062
+          },
+          "9": {
+            "occupancy": 1.003,
+            "price": 1.002
+          },
+          "10": {
+            "occupancy": 1.118,
+            "price": 1.084
+          },
+          "11": {
+            "occupancy": 0.777,
+            "price": 0.84
+          },
+          "12": {
+            "occupancy": 0.964,
+            "price": 0.974
+          }
+        }
+      },
+      "FRD1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.267,
+            "price": 0.475
+          },
+          "2": {
+            "occupancy": 0.394,
+            "price": 0.566
+          },
+          "3": {
+            "occupancy": 0.37,
+            "price": 0.549
+          },
+          "4": {
+            "occupancy": 1.064,
+            "price": 1.046
+          },
+          "5": {
+            "occupancy": 1.246,
+            "price": 1.176
+          },
+          "6": {
+            "occupancy": 1.136,
+            "price": 1.097
+          },
+          "7": {
+            "occupancy": 2.188,
+            "price": 1.851
+          },
+          "8": {
+            "occupancy": 2.639,
+            "price": 2.174
+          },
+          "9": {
+            "occupancy": 0.841,
+            "price": 0.886
+          },
+          "10": {
+            "occupancy": 0.781,
+            "price": 0.843
+          },
+          "11": {
+            "occupancy": 0.411,
+            "price": 0.578
+          },
+          "12": {
+            "occupancy": 0.665,
+            "price": 0.76
+          }
+        }
+      },
+      "FRD2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.416,
+            "price": 0.582
+          },
+          "2": {
+            "occupancy": 0.509,
+            "price": 0.648
+          },
+          "3": {
+            "occupancy": 0.516,
+            "price": 0.653
+          },
+          "4": {
+            "occupancy": 1.069,
+            "price": 1.049
+          },
+          "5": {
+            "occupancy": 1.203,
+            "price": 1.145
+          },
+          "6": {
+            "occupancy": 1.064,
+            "price": 1.046
+          },
+          "7": {
+            "occupancy": 1.868,
+            "price": 1.621
+          },
+          "8": {
+            "occupancy": 2.227,
+            "price": 1.879
+          },
+          "9": {
+            "occupancy": 0.869,
+            "price": 0.906
+          },
+          "10": {
+            "occupancy": 0.89,
+            "price": 0.921
+          },
+          "11": {
+            "occupancy": 0.572,
+            "price": 0.694
+          },
+          "12": {
+            "occupancy": 0.797,
+            "price": 0.855
+          }
+        }
+      },
+      "FRY2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 1.515,
+            "price": 1.369
+          },
+          "2": {
+            "occupancy": 1.703,
+            "price": 1.503
+          },
+          "3": {
+            "occupancy": 1.396,
+            "price": 1.284
+          },
+          "4": {
+            "occupancy": 1.325,
+            "price": 1.233
+          },
+          "5": {
+            "occupancy": 0.603,
+            "price": 0.716
+          },
+          "6": {
+            "occupancy": 0.442,
+            "price": 0.6
+          },
+          "7": {
+            "occupancy": 1.1,
+            "price": 1.072
+          },
+          "8": {
+            "occupancy": 1.061,
+            "price": 1.044
+          },
+          "9": {
+            "occupancy": 0.282,
+            "price": 0.486
+          },
+          "10": {
+            "occupancy": 0.559,
+            "price": 0.684
+          },
+          "11": {
+            "occupancy": 0.704,
+            "price": 0.788
+          },
+          "12": {
+            "occupancy": 1.31,
+            "price": 1.222
+          }
+        }
+      },
+      "FRI2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.394,
+            "price": 0.566
+          },
+          "2": {
+            "occupancy": 0.492,
+            "price": 0.636
+          },
+          "3": {
+            "occupancy": 0.519,
+            "price": 0.656
+          },
+          "4": {
+            "occupancy": 0.861,
+            "price": 0.9
+          },
+          "5": {
+            "occupancy": 1.084,
+            "price": 1.06
+          },
+          "6": {
+            "occupancy": 0.988,
+            "price": 0.991
+          },
+          "7": {
+            "occupancy": 1.969,
+            "price": 1.694
+          },
+          "8": {
+            "occupancy": 2.676,
+            "price": 2.2
+          },
+          "9": {
+            "occupancy": 0.85,
+            "price": 0.893
+          },
+          "10": {
+            "occupancy": 0.831,
+            "price": 0.879
+          },
+          "11": {
+            "occupancy": 0.547,
+            "price": 0.676
+          },
+          "12": {
+            "occupancy": 0.789,
+            "price": 0.849
+          }
+        }
+      },
+      "FRL0": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.359,
+            "price": 0.541
+          },
+          "2": {
+            "occupancy": 0.549,
+            "price": 0.677
+          },
+          "3": {
+            "occupancy": 0.451,
+            "price": 0.607
+          },
+          "4": {
+            "occupancy": 0.806,
+            "price": 0.861
+          },
+          "5": {
+            "occupancy": 0.998,
+            "price": 0.999
+          },
+          "6": {
+            "occupancy": 1.275,
+            "price": 1.197
+          },
+          "7": {
+            "occupancy": 2.296,
+            "price": 1.928
+          },
+          "8": {
+            "occupancy": 2.718,
+            "price": 2.23
+          },
+          "9": {
+            "occupancy": 1.027,
+            "price": 1.019
+          },
+          "10": {
+            "occupancy": 0.692,
+            "price": 0.779
+          },
+          "11": {
+            "occupancy": 0.293,
+            "price": 0.494
+          },
+          "12": {
+            "occupancy": 0.537,
+            "price": 0.668
+          }
+        }
+      },
+      "FRC1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.464,
+            "price": 0.616
+          },
+          "2": {
+            "occupancy": 0.522,
+            "price": 0.658
+          },
+          "3": {
+            "occupancy": 0.537,
+            "price": 0.668
+          },
+          "4": {
+            "occupancy": 0.982,
+            "price": 0.987
+          },
+          "5": {
+            "occupancy": 1.245,
+            "price": 1.175
+          },
+          "6": {
+            "occupancy": 1.108,
+            "price": 1.077
+          },
+          "7": {
+            "occupancy": 1.727,
+            "price": 1.521
+          },
+          "8": {
+            "occupancy": 1.956,
+            "price": 1.684
+          },
+          "9": {
+            "occupancy": 0.993,
+            "price": 0.995
+          },
+          "10": {
+            "occupancy": 0.954,
+            "price": 0.967
+          },
+          "11": {
+            "occupancy": 0.656,
+            "price": 0.754
+          },
+          "12": {
+            "occupancy": 0.856,
+            "price": 0.897
+          }
+        }
+      },
+      "FRK2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 1.138,
+            "price": 1.099
+          },
+          "2": {
+            "occupancy": 1.679,
+            "price": 1.486
+          },
+          "3": {
+            "occupancy": 1.097,
+            "price": 1.069
+          },
+          "4": {
+            "occupancy": 0.72,
+            "price": 0.8
+          },
+          "5": {
+            "occupancy": 0.643,
+            "price": 0.744
+          },
+          "6": {
+            "occupancy": 0.761,
+            "price": 0.829
+          },
+          "7": {
+            "occupancy": 1.422,
+            "price": 1.302
+          },
+          "8": {
+            "occupancy": 1.761,
+            "price": 1.545
+          },
+          "9": {
+            "occupancy": 0.603,
+            "price": 0.716
+          },
+          "10": {
+            "occupancy": 0.534,
+            "price": 0.666
+          },
+          "11": {
+            "occupancy": 0.395,
+            "price": 0.567
+          },
+          "12": {
+            "occupancy": 1.247,
+            "price": 1.177
+          }
+        }
+      },
+      "FRG0": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.347,
+            "price": 0.532
+          },
+          "2": {
+            "occupancy": 0.41,
+            "price": 0.578
+          },
+          "3": {
+            "occupancy": 0.429,
+            "price": 0.591
+          },
+          "4": {
+            "occupancy": 0.933,
+            "price": 0.952
+          },
+          "5": {
+            "occupancy": 1.157,
+            "price": 1.112
+          },
+          "6": {
+            "occupancy": 1.127,
+            "price": 1.091
+          },
+          "7": {
+            "occupancy": 2.101,
+            "price": 1.788
+          },
+          "8": {
+            "occupancy": 2.766,
+            "price": 2.264
+          },
+          "9": {
+            "occupancy": 0.831,
+            "price": 0.879
+          },
+          "10": {
+            "occupancy": 0.791,
+            "price": 0.85
+          },
+          "11": {
+            "occupancy": 0.466,
+            "price": 0.618
+          },
+          "12": {
+            "occupancy": 0.642,
+            "price": 0.744
           }
         }
       }
