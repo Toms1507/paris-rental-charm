@@ -36,37 +36,37 @@ export const MARKET_PARIS = {
       "price": 126,
       "occupancy": 0.427,
       "occupancyTop": 0.699,
-      "sample": 5327
+      "sample": 5103
     },
     "1": {
       "price": 163,
       "occupancy": 0.312,
       "occupancyTop": 0.57,
-      "sample": 9467
+      "sample": 9565
     },
     "2": {
       "price": 271,
       "occupancy": 0.37,
       "occupancyTop": 0.699,
-      "sample": 4363
+      "sample": 4444
     },
     "3": {
-      "price": 407,
+      "price": 406,
       "occupancy": 0.342,
       "occupancyTop": 0.699,
-      "sample": 2136
+      "sample": 2181
     }
   },
   "parisTrend": {
-    "price": 0.404,
+    "price": 0.398,
     "occupancy": 0.027
   },
   "capacity": {
     "0": {
-      "1": 0.727,
-      "2": 0.963,
-      "3": 1.137,
-      "4": 1.267
+      "1": 0.728,
+      "2": 0.964,
+      "3": 1.139,
+      "4": 1.266
     },
     "1": {
       "1": 0.547,
@@ -74,7 +74,7 @@ export const MARKET_PARIS = {
       "3": 0.945,
       "4": 1.113,
       "5": 1.25,
-      "6": 1.329
+      "6": 1.325
     },
     "2": {
       "2": 0.634,
@@ -82,16 +82,16 @@ export const MARKET_PARIS = {
       "4": 0.964,
       "5": 0.933,
       "6": 1.119,
-      "7": 1.038,
+      "7": 1.036,
       "8": 1.159
     },
     "3": {
       "4": 0.647,
       "5": 0.787,
-      "6": 0.963,
-      "7": 0.963,
+      "6": 0.964,
+      "7": 0.964,
       "8": 1.098,
-      "9": 1.11,
+      "9": 1.111,
       "10": 1.326
     }
   },
@@ -102,7 +102,7 @@ export const MARKET_PARIS = {
     },
     "ascenseur": {
       "occupancy": 1,
-      "price": 1.119
+      "price": 1.112
     },
     "balcon": {
       "occupancy": 1,
@@ -118,12 +118,12 @@ export const MARKET_PARIS = {
     },
     "vue": {
       "occupancy": 1,
-      "price": 1.096
+      "price": 1.101
     }
   },
   "propertyKinds": {
     "loft": {
-      "price": 1.047,
+      "price": 1.048,
       "occupancy": 1.041,
       "sample": 101
     },
@@ -135,16 +135,16 @@ export const MARKET_PARIS = {
   },
   "bathrooms": {
     "2": {
-      "price": 1.285,
+      "price": 1.275,
       "occupancy": 1.1,
-      "sample": 1455
+      "sample": 1531
     }
   },
   "extraBedrooms": {
     "4": {
-      "price": 1.266,
+      "price": 1.265,
       "occupancy": 1.1,
-      "sample": 400
+      "sample": 408
     },
     "5": {
       "price": 1,
@@ -154,7 +154,7 @@ export const MARKET_PARIS = {
   },
   "seasonality": {
     "1": {
-      "price": 0.912,
+      "price": 0.91,
       "occupancy": 0.88
     },
     "2": {
@@ -182,7 +182,7 @@ export const MARKET_PARIS = {
       "occupancy": 0.832
     },
     "8": {
-      "price": 0.873,
+      "price": 0.874,
       "occupancy": 0.95
     },
     "9": {
@@ -190,7 +190,7 @@ export const MARKET_PARIS = {
       "occupancy": 1.189
     },
     "10": {
-      "price": 1.111,
+      "price": 1.112,
       "occupancy": 1.066
     },
     "11": {
@@ -198,17 +198,17 @@ export const MARKET_PARIS = {
       "occupancy": 0.955
     },
     "12": {
-      "price": 0.937,
+      "price": 0.935,
       "occupancy": 0.965
     }
   },
   "arrondissements": {
     "1": {
       "priceIndex": 1.44,
-      "priceTrend": 0.289,
+      "priceTrend": 0.284,
       "sectors": {
         "nord": {
-          "index": 0.926,
+          "index": 0.927,
           "occupancyIndex": 1.0,
           "sample": 561
         },
@@ -223,44 +223,44 @@ export const MARKET_PARIS = {
           "sample": 2063
         },
         "ouest": {
-          "index": 1.072,
+          "index": 1.073,
           "occupancyIndex": 1.0,
           "sample": 2855
         }
       },
       "buckets": {
         "0": {
-          "price": 176,
+          "price": 175,
           "occupancy": 0.485,
           "occupancyTop": 0.699,
-          "sample": 202
+          "sample": 191
         },
         "1": {
           "price": 241,
-          "occupancy": 0.356,
+          "occupancy": 0.342,
           "occupancyTop": 0.597,
-          "sample": 302
+          "sample": 303
         },
         "2": {
           "price": 404,
           "occupancy": 0.455,
           "occupancyTop": 0.699,
-          "sample": 176
+          "sample": 184
         },
         "3": {
           "price": 536,
           "occupancy": 0.627,
           "occupancyTop": 0.699,
-          "sample": 77
+          "sample": 79
         }
       }
     },
     "2": {
       "priceIndex": 1.216,
-      "priceTrend": 0.345,
+      "priceTrend": 0.336,
       "sectors": {
         "nord": {
-          "index": 0.949,
+          "index": 0.948,
           "occupancyIndex": 1.0,
           "sample": 1677
         },
@@ -270,7 +270,7 @@ export const MARKET_PARIS = {
           "sample": 3000
         },
         "est": {
-          "index": 0.974,
+          "index": 0.973,
           "occupancyIndex": 1.0,
           "sample": 3492
         },
@@ -282,28 +282,28 @@ export const MARKET_PARIS = {
       },
       "buckets": {
         "0": {
-          "price": 148,
+          "price": 147,
           "occupancy": 0.485,
           "occupancyTop": 0.699,
-          "sample": 322
+          "sample": 307
         },
         "1": {
-          "price": 208,
-          "occupancy": 0.37,
+          "price": 209,
+          "occupancy": 0.4,
           "occupancyTop": 0.699,
-          "sample": 439
+          "sample": 443
         },
         "2": {
           "price": 319,
-          "occupancy": 0.485,
+          "occupancy": 0.455,
           "occupancyTop": 0.699,
-          "sample": 268
+          "sample": 276
         },
         "3": {
           "price": 469,
           "occupancy": 0.542,
           "occupancyTop": 0.699,
-          "sample": 189
+          "sample": 192
         }
       }
     },
@@ -312,7 +312,7 @@ export const MARKET_PARIS = {
       "priceTrend": 0.33,
       "sectors": {
         "nord": {
-          "index": 0.946,
+          "index": 0.947,
           "occupancyIndex": 1.0,
           "sample": 3735
         },
@@ -322,12 +322,12 @@ export const MARKET_PARIS = {
           "sample": 2784
         },
         "est": {
-          "index": 1.027,
+          "index": 1.028,
           "occupancyIndex": 1.0,
           "sample": 3476
         },
         "ouest": {
-          "index": 0.981,
+          "index": 0.98,
           "occupancyIndex": 1.0,
           "sample": 3679
         }
@@ -337,19 +337,19 @@ export const MARKET_PARIS = {
           "price": 149,
           "occupancy": 0.427,
           "occupancyTop": 0.699,
-          "sample": 345
+          "sample": 333
         },
         "1": {
           "price": 206,
           "occupancy": 0.37,
           "occupancyTop": 0.699,
-          "sample": 550
+          "sample": 555
         },
         "2": {
           "price": 328,
           "occupancy": 0.4,
           "occupancyTop": 0.699,
-          "sample": 295
+          "sample": 302
         },
         "3": {
           "price": 483,
@@ -360,8 +360,8 @@ export const MARKET_PARIS = {
       }
     },
     "4": {
-      "priceIndex": 1.31,
-      "priceTrend": 0.384,
+      "priceIndex": 1.311,
+      "priceTrend": 0.38,
       "sectors": {
         "nord": {
           "index": 1.034,
@@ -369,7 +369,7 @@ export const MARKET_PARIS = {
           "sample": 2207
         },
         "sud": {
-          "index": 1.018,
+          "index": 1.019,
           "occupancyIndex": 0.9,
           "sample": 1475
         },
@@ -379,7 +379,7 @@ export const MARKET_PARIS = {
           "sample": 3162
         },
         "ouest": {
-          "index": 1.005,
+          "index": 1.003,
           "occupancyIndex": 1.067,
           "sample": 1883
         }
@@ -389,44 +389,44 @@ export const MARKET_PARIS = {
           "price": 155,
           "occupancy": 0.427,
           "occupancyTop": 0.699,
-          "sample": 236
+          "sample": 227
         },
         "1": {
-          "price": 223,
+          "price": 224,
           "occupancy": 0.342,
           "occupancyTop": 0.542,
-          "sample": 361
+          "sample": 365
         },
         "2": {
           "price": 362,
           "occupancy": 0.342,
-          "occupancyTop": 0.655,
-          "sample": 199
+          "occupancyTop": 0.627,
+          "sample": 202
         },
         "3": {
           "price": 494,
           "occupancy": 0.342,
           "occupancyTop": 0.699,
-          "sample": 78
+          "sample": 80
         }
       }
     },
     "5": {
       "priceIndex": 1.141,
-      "priceTrend": 0.415,
+      "priceTrend": 0.408,
       "sectors": {
         "nord": {
-          "index": 1.137,
+          "index": 1.138,
           "occupancyIndex": 1.1,
           "sample": 3103
         },
         "sud": {
-          "index": 0.9,
+          "index": 0.899,
           "occupancyIndex": 0.9,
           "sample": 2287
         },
         "est": {
-          "index": 0.952,
+          "index": 0.951,
           "occupancyIndex": 0.908,
           "sample": 1644
         },
@@ -438,34 +438,34 @@ export const MARKET_PARIS = {
       },
       "buckets": {
         "0": {
-          "price": 141,
+          "price": 140,
           "occupancy": 0.342,
-          "occupancyTop": 0.655,
-          "sample": 183
+          "occupancyTop": 0.627,
+          "sample": 172
         },
         "1": {
           "price": 192,
-          "occupancy": 0.312,
+          "occupancy": 0.327,
           "occupancyTop": 0.512,
-          "sample": 335
+          "sample": 342
         },
         "2": {
           "price": 303,
           "occupancy": 0.4,
-          "occupancyTop": 0.597,
-          "sample": 181
+          "occupancyTop": 0.627,
+          "sample": 183
         },
         "3": {
           "price": 444,
-          "occupancy": 0.342,
+          "occupancy": 0.37,
           "occupancyTop": 0.699,
-          "sample": 89
+          "sample": 91
         }
       }
     },
     "6": {
       "priceIndex": 1.398,
-      "priceTrend": 0.303,
+      "priceTrend": 0.302,
       "sectors": {
         "nord": {
           "index": 1.055,
@@ -473,12 +473,12 @@ export const MARKET_PARIS = {
           "sample": 1804
         },
         "sud": {
-          "index": 0.96,
+          "index": 0.962,
           "occupancyIndex": 0.9,
           "sample": 1374
         },
         "est": {
-          "index": 1.048,
+          "index": 1.047,
           "occupancyIndex": 1.1,
           "sample": 1980
         },
@@ -491,15 +491,15 @@ export const MARKET_PARIS = {
       "buckets": {
         "0": {
           "price": 155,
-          "occupancy": 0.4,
+          "occupancy": 0.37,
           "occupancyTop": 0.699,
-          "sample": 178
+          "sample": 175
         },
         "1": {
           "price": 241,
-          "occupancy": 0.329,
-          "occupancyTop": 0.57,
-          "sample": 298
+          "occupancy": 0.342,
+          "occupancyTop": 0.597,
+          "sample": 301
         },
         "2": {
           "price": 391,
@@ -517,20 +517,20 @@ export const MARKET_PARIS = {
     },
     "7": {
       "priceIndex": 1.373,
-      "priceTrend": 0.312,
+      "priceTrend": 0.3,
       "sectors": {
         "nord": {
-          "index": 0.978,
+          "index": 0.979,
           "occupancyIndex": 1.0,
           "sample": 1168
         },
         "sud": {
-          "index": 0.921,
+          "index": 0.918,
           "occupancyIndex": 0.9,
           "sample": 1160
         },
         "est": {
-          "index": 1.067,
+          "index": 1.06,
           "occupancyIndex": 0.937,
           "sample": 1908
         },
@@ -543,46 +543,46 @@ export const MARKET_PARIS = {
       "buckets": {
         "0": {
           "price": 157,
-          "occupancy": 0.427,
+          "occupancy": 0.385,
           "occupancyTop": 0.699,
-          "sample": 159
+          "sample": 148
         },
         "1": {
           "price": 228,
           "occupancy": 0.37,
-          "occupancyTop": 0.655,
-          "sample": 280
+          "occupancyTop": 0.685,
+          "sample": 286
         },
         "2": {
           "price": 379,
-          "occupancy": 0.342,
+          "occupancy": 0.37,
           "occupancyTop": 0.685,
-          "sample": 121
+          "sample": 125
         },
         "3": {
           "price": 608,
           "occupancy": 0.342,
           "occupancyTop": 0.699,
-          "sample": 55
+          "sample": 56
         }
       }
     },
     "8": {
-      "priceIndex": 1.373,
-      "priceTrend": 0.36,
+      "priceIndex": 1.372,
+      "priceTrend": 0.349,
       "sectors": {
         "nord": {
-          "index": 0.785,
+          "index": 0.787,
           "occupancyIndex": 1.0,
           "sample": 1180
         },
         "sud": {
-          "index": 1.068,
+          "index": 1.069,
           "occupancyIndex": 1.0,
           "sample": 1020
         },
         "est": {
-          "index": 0.968,
+          "index": 0.966,
           "occupancyIndex": 1.0,
           "sample": 3209
         },
@@ -594,33 +594,33 @@ export const MARKET_PARIS = {
       },
       "buckets": {
         "0": {
-          "price": 164,
-          "occupancy": 0.455,
+          "price": 163,
+          "occupancy": 0.485,
           "occupancyTop": 0.699,
-          "sample": 200
+          "sample": 181
         },
         "1": {
           "price": 228,
           "occupancy": 0.4,
           "occupancyTop": 0.699,
-          "sample": 297
+          "sample": 305
         },
         "2": {
           "price": 387,
-          "occupancy": 0.485,
+          "occupancy": 0.455,
           "occupancyTop": 0.699,
-          "sample": 223
+          "sample": 229
         },
         "3": {
-          "price": 541,
+          "price": 540,
           "occupancy": 0.4,
           "occupancyTop": 0.699,
-          "sample": 130
+          "sample": 135
         }
       }
     },
     "9": {
-      "priceIndex": 1.035,
+      "priceIndex": 1.036,
       "priceTrend": 0.372,
       "sectors": {
         "nord": {
@@ -629,7 +629,7 @@ export const MARKET_PARIS = {
           "sample": 1721
         },
         "sud": {
-          "index": 1.1,
+          "index": 1.099,
           "occupancyIndex": 1.0,
           "sample": 2362
         },
@@ -639,7 +639,7 @@ export const MARKET_PARIS = {
           "sample": 2822
         },
         "ouest": {
-          "index": 1.039,
+          "index": 1.041,
           "occupancyIndex": 1.0,
           "sample": 3638
         }
@@ -647,33 +647,33 @@ export const MARKET_PARIS = {
       "buckets": {
         "0": {
           "price": 133,
-          "occupancy": 0.512,
+          "occupancy": 0.537,
           "occupancyTop": 0.699,
-          "sample": 280
+          "sample": 261
         },
         "1": {
           "price": 171,
           "occupancy": 0.342,
           "occupancyTop": 0.627,
-          "sample": 422
+          "sample": 430
         },
         "2": {
-          "price": 272,
-          "occupancy": 0.385,
+          "price": 273,
+          "occupancy": 0.37,
           "occupancyTop": 0.699,
-          "sample": 216
+          "sample": 223
         },
         "3": {
           "price": 400,
           "occupancy": 0.4,
           "occupancyTop": 0.699,
-          "sample": 107
+          "sample": 111
         }
       }
     },
     "10": {
-      "priceIndex": 0.927,
-      "priceTrend": 0.419,
+      "priceIndex": 0.928,
+      "priceTrend": 0.417,
       "sectors": {
         "nord": {
           "index": 0.902,
@@ -681,7 +681,7 @@ export const MARKET_PARIS = {
           "sample": 4238
         },
         "sud": {
-          "index": 1.086,
+          "index": 1.085,
           "occupancyIndex": 1.02,
           "sample": 2581
         },
@@ -701,31 +701,31 @@ export const MARKET_PARIS = {
           "price": 120,
           "occupancy": 0.455,
           "occupancyTop": 0.699,
-          "sample": 348
+          "sample": 340
         },
         "1": {
           "price": 152,
           "occupancy": 0.312,
           "occupancyTop": 0.542,
-          "sample": 693
+          "sample": 698
         },
         "2": {
           "price": 242,
           "occupancy": 0.342,
           "occupancyTop": 0.699,
-          "sample": 346
+          "sample": 348
         },
         "3": {
           "price": 369,
           "occupancy": 0.4,
           "occupancyTop": 0.699,
-          "sample": 175
+          "sample": 176
         }
       }
     },
     "11": {
       "priceIndex": 0.918,
-      "priceTrend": 0.427,
+      "priceTrend": 0.421,
       "sectors": {
         "nord": {
           "index": 0.945,
@@ -738,12 +738,12 @@ export const MARKET_PARIS = {
           "sample": 5377
         },
         "est": {
-          "index": 0.948,
+          "index": 0.949,
           "occupancyIndex": 1.0,
           "sample": 4198
         },
         "ouest": {
-          "index": 1.2,
+          "index": 1.202,
           "occupancyIndex": 0.954,
           "sample": 3127
         }
@@ -753,34 +753,34 @@ export const MARKET_PARIS = {
           "price": 118,
           "occupancy": 0.37,
           "occupancyTop": 0.655,
-          "sample": 437
+          "sample": 425
         },
         "1": {
           "price": 152,
           "occupancy": 0.312,
           "occupancyTop": 0.512,
-          "sample": 962
+          "sample": 966
         },
         "2": {
           "price": 242,
           "occupancy": 0.37,
           "occupancyTop": 0.699,
-          "sample": 358
+          "sample": 362
         },
         "3": {
           "price": 328,
           "occupancy": 0.312,
           "occupancyTop": 0.597,
-          "sample": 154
+          "sample": 158
         }
       }
     },
     "12": {
       "priceIndex": 0.82,
-      "priceTrend": 0.41,
+      "priceTrend": 0.408,
       "sectors": {
         "nord": {
-          "index": 1.052,
+          "index": 1.053,
           "occupancyIndex": 0.9,
           "sample": 450
         },
@@ -790,7 +790,7 @@ export const MARKET_PARIS = {
           "sample": 1582
         },
         "est": {
-          "index": 0.922,
+          "index": 0.923,
           "occupancyIndex": 0.9,
           "sample": 2243
         },
@@ -805,49 +805,49 @@ export const MARKET_PARIS = {
           "price": 106,
           "occupancy": 0.485,
           "occupancyTop": 0.699,
-          "sample": 208
+          "sample": 202
         },
         "1": {
           "price": 139,
           "occupancy": 0.37,
           "occupancyTop": 0.685,
-          "sample": 366
+          "sample": 367
         },
         "2": {
           "price": 203,
-          "occupancy": 0.342,
+          "occupancy": 0.356,
           "occupancyTop": 0.685,
-          "sample": 127
+          "sample": 130
         },
         "3": {
           "price": 296,
           "occupancy": 0.312,
-          "occupancyTop": 0.597,
-          "sample": 66
+          "occupancyTop": 0.627,
+          "sample": 68
         }
       }
     },
     "13": {
-      "priceIndex": 0.804,
-      "priceTrend": 0.439,
+      "priceIndex": 0.803,
+      "priceTrend": 0.435,
       "sectors": {
         "nord": {
-          "index": 1.082,
+          "index": 1.084,
           "occupancyIndex": 0.952,
           "sample": 1564
         },
         "sud": {
-          "index": 0.925,
+          "index": 0.924,
           "occupancyIndex": 1.048,
           "sample": 1107
         },
         "est": {
-          "index": 0.976,
+          "index": 0.977,
           "occupancyIndex": 1.0,
           "sample": 1569
         },
         "ouest": {
-          "index": 0.995,
+          "index": 0.994,
           "occupancyIndex": 1.1,
           "sample": 1528
         }
@@ -857,34 +857,34 @@ export const MARKET_PARIS = {
           "price": 106,
           "occupancy": 0.4,
           "occupancyTop": 0.685,
-          "sample": 159
+          "sample": 150
         },
         "1": {
           "price": 137,
           "occupancy": 0.285,
           "occupancyTop": 0.57,
-          "sample": 259
+          "sample": 261
         },
         "2": {
           "price": 198,
           "occupancy": 0.312,
           "occupancyTop": 0.542,
-          "sample": 103
+          "sample": 107
         },
         "3": {
           "price": 268,
-          "occupancy": 0.285,
+          "occupancy": 0.271,
           "occupancyTop": 0.427,
-          "sample": 53
+          "sample": 56
         }
       }
     },
     "14": {
       "priceIndex": 0.863,
-      "priceTrend": 0.404,
+      "priceTrend": 0.395,
       "sectors": {
         "nord": {
-          "index": 1.157,
+          "index": 1.159,
           "occupancyIndex": 0.908,
           "sample": 1969
         },
@@ -894,12 +894,12 @@ export const MARKET_PARIS = {
           "sample": 1534
         },
         "est": {
-          "index": 0.969,
+          "index": 0.968,
           "occupancyIndex": 0.9,
           "sample": 1568
         },
         "ouest": {
-          "index": 0.931,
+          "index": 0.932,
           "occupancyIndex": 1.1,
           "sample": 1694
         }
@@ -907,15 +907,15 @@ export const MARKET_PARIS = {
       "buckets": {
         "0": {
           "price": 112,
-          "occupancy": 0.4,
-          "occupancyTop": 0.655,
-          "sample": 180
+          "occupancy": 0.427,
+          "occupancyTop": 0.699,
+          "sample": 171
         },
         "1": {
           "price": 144,
           "occupancy": 0.312,
           "occupancyTop": 0.57,
-          "sample": 304
+          "sample": 312
         },
         "2": {
           "price": 217,
@@ -927,16 +927,16 @@ export const MARKET_PARIS = {
           "price": 318,
           "occupancy": 0.285,
           "occupancyTop": 0.455,
-          "sample": 59
+          "sample": 60
         }
       }
     },
     "15": {
-      "priceIndex": 0.998,
-      "priceTrend": 0.396,
+      "priceIndex": 0.999,
+      "priceTrend": 0.387,
       "sectors": {
         "nord": {
-          "index": 1.174,
+          "index": 1.173,
           "occupancyIndex": 1.062,
           "sample": 4763
         },
@@ -946,12 +946,12 @@ export const MARKET_PARIS = {
           "sample": 4149
         },
         "est": {
-          "index": 0.985,
+          "index": 0.984,
           "occupancyIndex": 1.062,
           "sample": 4322
         },
         "ouest": {
-          "index": 0.981,
+          "index": 0.979,
           "occupancyIndex": 0.9,
           "sample": 3253
         }
@@ -961,31 +961,31 @@ export const MARKET_PARIS = {
           "price": 127,
           "occupancy": 0.455,
           "occupancyTop": 0.699,
-          "sample": 471
+          "sample": 451
         },
         "1": {
           "price": 163,
           "occupancy": 0.312,
           "occupancyTop": 0.597,
-          "sample": 702
+          "sample": 707
         },
         "2": {
           "price": 263,
           "occupancy": 0.37,
           "occupancyTop": 0.685,
-          "sample": 319
+          "sample": 329
         },
         "3": {
           "price": 407,
-          "occupancy": 0.285,
-          "occupancyTop": 0.627,
-          "sample": 138
+          "occupancy": 0.342,
+          "occupancyTop": 0.685,
+          "sample": 143
         }
       }
     },
     "16": {
-      "priceIndex": 1.148,
-      "priceTrend": 0.407,
+      "priceIndex": 1.149,
+      "priceTrend": 0.401,
       "sectors": {
         "nord": {
           "index": 1.074,
@@ -1003,7 +1003,7 @@ export const MARKET_PARIS = {
           "sample": 2323
         },
         "ouest": {
-          "index": 0.92,
+          "index": 0.921,
           "occupancyIndex": 0.9,
           "sample": 1253
         }
@@ -1013,31 +1013,31 @@ export const MARKET_PARIS = {
           "price": 131,
           "occupancy": 0.427,
           "occupancyTop": 0.699,
-          "sample": 217
+          "sample": 212
         },
         "1": {
           "price": 189,
           "occupancy": 0.285,
           "occupancyTop": 0.57,
-          "sample": 417
+          "sample": 419
         },
         "2": {
           "price": 318,
           "occupancy": 0.312,
           "occupancyTop": 0.512,
-          "sample": 303
+          "sample": 305
         },
         "3": {
           "price": 503,
-          "occupancy": 0.299,
+          "occupancy": 0.285,
           "occupancyTop": 0.57,
-          "sample": 138
+          "sample": 139
         }
       }
     },
     "17": {
       "priceIndex": 0.927,
-      "priceTrend": 0.448,
+      "priceTrend": 0.429,
       "sectors": {
         "nord": {
           "index": 0.863,
@@ -1050,12 +1050,12 @@ export const MARKET_PARIS = {
           "sample": 420
         },
         "est": {
-          "index": 0.917,
+          "index": 0.916,
           "occupancyIndex": 0.9,
           "sample": 3406
         },
         "ouest": {
-          "index": 1.119,
+          "index": 1.12,
           "occupancyIndex": 1.067,
           "sample": 5354
         }
@@ -1065,31 +1065,31 @@ export const MARKET_PARIS = {
           "price": 119,
           "occupancy": 0.542,
           "occupancyTop": 0.699,
-          "sample": 299
+          "sample": 277
         },
         "1": {
           "price": 153,
           "occupancy": 0.312,
           "occupancyTop": 0.542,
-          "sample": 504
+          "sample": 517
         },
         "2": {
           "price": 238,
           "occupancy": 0.342,
           "occupancyTop": 0.685,
-          "sample": 206
+          "sample": 210
         },
         "3": {
-          "price": 379,
-          "occupancy": 0.285,
-          "occupancyTop": 0.627,
-          "sample": 106
+          "price": 378,
+          "occupancy": 0.312,
+          "occupancyTop": 0.685,
+          "sample": 111
         }
       }
     },
     "18": {
       "priceIndex": 0.827,
-      "priceTrend": 0.417,
+      "priceTrend": 0.413,
       "sectors": {
         "nord": {
           "index": 0.932,
@@ -1097,7 +1097,7 @@ export const MARKET_PARIS = {
           "sample": 4172
         },
         "sud": {
-          "index": 1.163,
+          "index": 1.162,
           "occupancyIndex": 1.1,
           "sample": 4134
         },
@@ -1117,31 +1117,31 @@ export const MARKET_PARIS = {
           "price": 108,
           "occupancy": 0.427,
           "occupancyTop": 0.699,
-          "sample": 459
+          "sample": 439
         },
         "1": {
           "price": 137,
           "occupancy": 0.312,
           "occupancyTop": 0.512,
-          "sample": 1102
+          "sample": 1113
         },
         "2": {
           "price": 204,
           "occupancy": 0.342,
           "occupancyTop": 0.627,
-          "sample": 323
+          "sample": 329
         },
         "3": {
           "price": 303,
           "occupancy": 0.312,
           "occupancyTop": 0.512,
-          "sample": 123
+          "sample": 126
         }
       }
     },
     "19": {
       "priceIndex": 0.725,
-      "priceTrend": 0.45,
+      "priceTrend": 0.448,
       "sectors": {
         "nord": {
           "index": 0.95,
@@ -1149,7 +1149,7 @@ export const MARKET_PARIS = {
           "sample": 2724
         },
         "sud": {
-          "index": 1.072,
+          "index": 1.071,
           "occupancyIndex": 0.9,
           "sample": 2281
         },
@@ -1159,7 +1159,7 @@ export const MARKET_PARIS = {
           "sample": 2277
         },
         "ouest": {
-          "index": 0.988,
+          "index": 0.989,
           "occupancyIndex": 1.059,
           "sample": 1693
         }
@@ -1169,7 +1169,7 @@ export const MARKET_PARIS = {
           "price": 99,
           "occupancy": 0.342,
           "occupancyTop": 0.685,
-          "sample": 198
+          "sample": 196
         },
         "1": {
           "price": 121,
@@ -1180,20 +1180,20 @@ export const MARKET_PARIS = {
         "2": {
           "price": 169,
           "occupancy": 0.227,
-          "occupancyTop": 0.455,
-          "sample": 166
+          "occupancyTop": 0.485,
+          "sample": 167
         },
         "3": {
           "price": 258,
           "occupancy": 0.285,
           "occupancyTop": 0.4,
-          "sample": 78
+          "sample": 79
         }
       }
     },
     "20": {
       "priceIndex": 0.693,
-      "priceTrend": 0.385,
+      "priceTrend": 0.384,
       "sectors": {
         "nord": {
           "index": 0.982,
@@ -1201,17 +1201,17 @@ export const MARKET_PARIS = {
           "sample": 1891
         },
         "sud": {
-          "index": 0.995,
+          "index": 0.996,
           "occupancyIndex": 1.059,
           "sample": 3452
         },
         "est": {
-          "index": 0.98,
+          "index": 0.981,
           "occupancyIndex": 0.9,
           "sample": 1229
         },
         "ouest": {
-          "index": 1.031,
+          "index": 1.032,
           "occupancyIndex": 1.0,
           "sample": 2692
         }
@@ -1219,15 +1219,15 @@ export const MARKET_PARIS = {
       "buckets": {
         "0": {
           "price": 92,
-          "occupancy": 0.392,
+          "occupancy": 0.384,
           "occupancyTop": 0.655,
-          "sample": 246
+          "sample": 245
         },
         "1": {
           "price": 114,
           "occupancy": 0.285,
           "occupancyTop": 0.455,
-          "sample": 445
+          "sample": 446
         },
         "2": {
           "price": 164,
@@ -1266,19 +1266,19 @@ export const MARKET_PARIS = {
           "price": 76,
           "occupancy": 0.362,
           "occupancyTop": 0.658,
-          "sample": 809
+          "sample": 787
         },
         "1": {
-          "price": 96,
+          "price": 97,
           "occupancy": 0.296,
           "occupancyTop": 0.542,
-          "sample": 1173
+          "sample": 1185
         },
         "2": {
           "price": 143,
           "occupancy": 0.263,
           "occupancyTop": 0.46,
-          "sample": 505
+          "sample": 515
         },
         "3": {
           "price": 227,
@@ -1309,7 +1309,7 @@ export const MARKET_PARIS = {
           "occupancy": 1.022
         },
         "6": {
-          "price": 0.997,
+          "price": 0.999,
           "occupancy": 0.98
         },
         "7": {
@@ -1329,11 +1329,11 @@ export const MARKET_PARIS = {
           "occupancy": 1.095
         },
         "11": {
-          "price": 0.997,
+          "price": 0.999,
           "occupancy": 1.06
         },
         "12": {
-          "price": 1.164,
+          "price": 1.16,
           "occupancy": 0.999
         }
       }
@@ -1409,65 +1409,65 @@ export const MARKET_PARIS = {
       ],
       "buckets": {
         "0": {
-          "price": 74,
+          "price": 73,
           "occupancy": 0.279,
           "occupancyTop": 0.542,
-          "sample": 906
+          "sample": 846
         },
         "1": {
           "price": 96,
-          "occupancy": 0.214,
-          "occupancyTop": 0.427,
-          "sample": 1270
+          "occupancy": 0.23,
+          "occupancyTop": 0.444,
+          "sample": 1287
         },
         "2": {
           "price": 139,
           "occupancy": 0.214,
           "occupancyTop": 0.395,
-          "sample": 690
+          "sample": 724
         },
         "3": {
           "price": 245,
           "occupancy": 0.164,
           "occupancyTop": 0.279,
-          "sample": 664
+          "sample": 673
         }
       },
       "seasonality": {
         "1": {
-          "price": 0.98,
+          "price": 0.977,
           "occupancy": 0.906
         },
         "2": {
-          "price": 0.969,
+          "price": 0.968,
           "occupancy": 0.91
         },
         "3": {
-          "price": 0.958,
+          "price": 0.959,
           "occupancy": 0.958
         },
         "4": {
-          "price": 0.981,
+          "price": 0.985,
           "occupancy": 1.011
         },
         "5": {
-          "price": 1.005,
+          "price": 1.004,
           "occupancy": 1.065
         },
         "6": {
-          "price": 1.005,
+          "price": 1.004,
           "occupancy": 1.015
         },
         "7": {
-          "price": 1.034,
+          "price": 1.036,
           "occupancy": 1.011
         },
         "8": {
-          "price": 1.039,
+          "price": 1.038,
           "occupancy": 1.083
         },
         "9": {
-          "price": 1.03,
+          "price": 1.033,
           "occupancy": 1.128
         },
         "10": {
@@ -1479,7 +1479,7 @@ export const MARKET_PARIS = {
           "occupancy": 0.929
         },
         "12": {
-          "price": 1.0,
+          "price": 0.994,
           "occupancy": 0.991
         }
       }
@@ -1623,26 +1623,26 @@ export const MARKET_PARIS = {
         "0": {
           "price": 86,
           "occupancy": 0.214,
-          "occupancyTop": 0.362,
-          "sample": 752
+          "occupancyTop": 0.345,
+          "sample": 732
         },
         "1": {
           "price": 96,
           "occupancy": 0.197,
-          "occupancyTop": 0.329,
-          "sample": 1389
+          "occupancyTop": 0.345,
+          "sample": 1402
         },
         "2": {
           "price": 125,
           "occupancy": 0.181,
           "occupancyTop": 0.296,
-          "sample": 1050
+          "sample": 1056
         },
         "3": {
           "price": 247,
           "occupancy": 0.115,
           "occupancyTop": 0.214,
-          "sample": 1000
+          "sample": 1001
         }
       },
       "seasonality": {
@@ -1699,10 +1699,10 @@ export const MARKET_PARIS = {
   },
   "nationalModel": {
     "price": {
-      "a": -1.356,
-      "b": 0.6991,
+      "a": -1.3594,
+      "b": 0.6995,
       "r2": 0.887,
-      "residualSd": 0.123,
+      "residualSd": 0.124,
       "zones": 72,
       "crossValidationError": {
         "Paris": 0.124,
@@ -1713,14 +1713,14 @@ export const MARKET_PARIS = {
     },
     "buckets": {
       "0": {
-        "ratio": 0.791,
+        "ratio": 0.79,
         "occupancy": 0.321,
         "occupancyTop": 0.6
       },
       "1": {
         "ratio": 1.0,
-        "occupancy": 0.255,
-        "occupancyTop": 0.485
+        "occupancy": 0.263,
+        "occupancyTop": 0.493
       },
       "2": {
         "ratio": 1.447,
@@ -1751,217 +1751,58 @@ export const MARKET_PARIS = {
         "occupancyTop": 0.699
       }
     },
-    "priceSeasonSlope": 0.716,
+    "priceSeasonSlope": 0.719,
     "seasonality": {
-      "FRY4": {
+      "FRY2": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.913,
-            "price": 0.938
+            "occupancy": 1.515,
+            "price": 1.37
           },
           "2": {
-            "occupancy": 0.758,
-            "price": 0.827
+            "occupancy": 1.703,
+            "price": 1.505
           },
           "3": {
-            "occupancy": 0.738,
-            "price": 0.812
+            "occupancy": 1.396,
+            "price": 1.285
           },
           "4": {
-            "occupancy": 0.882,
-            "price": 0.916
+            "occupancy": 1.325,
+            "price": 1.234
           },
           "5": {
-            "occupancy": 0.87,
-            "price": 0.907
+            "occupancy": 0.603,
+            "price": 0.715
           },
           "6": {
-            "occupancy": 0.609,
-            "price": 0.72
+            "occupancy": 0.442,
+            "price": 0.599
           },
           "7": {
-            "occupancy": 1.245,
-            "price": 1.175
+            "occupancy": 1.1,
+            "price": 1.072
           },
           "8": {
-            "occupancy": 1.149,
-            "price": 1.107
+            "occupancy": 1.061,
+            "price": 1.044
           },
           "9": {
-            "occupancy": 0.957,
-            "price": 0.969
+            "occupancy": 0.282,
+            "price": 0.484
           },
           "10": {
-            "occupancy": 1.424,
-            "price": 1.304
+            "occupancy": 0.559,
+            "price": 0.683
           },
           "11": {
-            "occupancy": 1.304,
-            "price": 1.218
+            "occupancy": 0.704,
+            "price": 0.787
           },
           "12": {
-            "occupancy": 1.15,
-            "price": 1.107
-          }
-        }
-      },
-      "FRJ1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.342,
-            "price": 0.529
-          },
-          "2": {
-            "occupancy": 0.453,
-            "price": 0.608
-          },
-          "3": {
-            "occupancy": 0.374,
-            "price": 0.552
-          },
-          "4": {
-            "occupancy": 0.763,
-            "price": 0.83
-          },
-          "5": {
-            "occupancy": 0.878,
-            "price": 0.913
-          },
-          "6": {
-            "occupancy": 0.984,
-            "price": 0.989
-          },
-          "7": {
-            "occupancy": 2.404,
-            "price": 2.005
-          },
-          "8": {
-            "occupancy": 3.322,
-            "price": 2.663
-          },
-          "9": {
-            "occupancy": 0.82,
-            "price": 0.871
-          },
-          "10": {
-            "occupancy": 0.647,
-            "price": 0.747
-          },
-          "11": {
-            "occupancy": 0.343,
-            "price": 0.53
-          },
-          "12": {
-            "occupancy": 0.672,
-            "price": 0.765
-          }
-        }
-      },
-      "FRB0": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.413,
-            "price": 0.58
-          },
-          "2": {
-            "occupancy": 0.504,
-            "price": 0.645
-          },
-          "3": {
-            "occupancy": 0.532,
-            "price": 0.665
-          },
-          "4": {
-            "occupancy": 1.137,
-            "price": 1.098
-          },
-          "5": {
-            "occupancy": 1.296,
-            "price": 1.212
-          },
-          "6": {
-            "occupancy": 1.088,
-            "price": 1.063
-          },
-          "7": {
-            "occupancy": 1.692,
-            "price": 1.495
-          },
-          "8": {
-            "occupancy": 2.022,
-            "price": 1.732
-          },
-          "9": {
-            "occupancy": 0.906,
-            "price": 0.933
-          },
-          "10": {
-            "occupancy": 0.984,
-            "price": 0.989
-          },
-          "11": {
-            "occupancy": 0.59,
-            "price": 0.706
-          },
-          "12": {
-            "occupancy": 0.835,
-            "price": 0.882
-          }
-        }
-      },
-      "FRK1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.547,
-            "price": 0.676
-          },
-          "2": {
-            "occupancy": 1.09,
-            "price": 1.064
-          },
-          "3": {
-            "occupancy": 0.52,
-            "price": 0.656
-          },
-          "4": {
-            "occupancy": 0.848,
-            "price": 0.891
-          },
-          "5": {
-            "occupancy": 1.046,
-            "price": 1.033
-          },
-          "6": {
-            "occupancy": 0.839,
-            "price": 0.885
-          },
-          "7": {
-            "occupancy": 1.758,
-            "price": 1.543
-          },
-          "8": {
-            "occupancy": 2.45,
-            "price": 2.038
-          },
-          "9": {
-            "occupancy": 0.711,
-            "price": 0.793
-          },
-          "10": {
-            "occupancy": 0.768,
-            "price": 0.834
-          },
-          "11": {
-            "occupancy": 0.452,
-            "price": 0.608
-          },
-          "12": {
-            "occupancy": 0.972,
-            "price": 0.98
+            "occupancy": 1.31,
+            "price": 1.223
           }
         }
       },
@@ -1970,15 +1811,15 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.48,
-            "price": 0.628
+            "price": 0.626
           },
           "2": {
             "occupancy": 0.61,
-            "price": 0.721
+            "price": 0.72
           },
           "3": {
             "occupancy": 0.625,
-            "price": 0.732
+            "price": 0.73
           },
           "4": {
             "occupancy": 1.131,
@@ -1986,7 +1827,7 @@ export const MARKET_PARIS = {
           },
           "5": {
             "occupancy": 1.171,
-            "price": 1.122
+            "price": 1.123
           },
           "6": {
             "occupancy": 1.014,
@@ -1994,11 +1835,11 @@ export const MARKET_PARIS = {
           },
           "7": {
             "occupancy": 1.679,
-            "price": 1.486
+            "price": 1.488
           },
           "8": {
             "occupancy": 1.884,
-            "price": 1.633
+            "price": 1.636
           },
           "9": {
             "occupancy": 0.894,
@@ -2010,7 +1851,7 @@ export const MARKET_PARIS = {
           },
           "11": {
             "occupancy": 0.646,
-            "price": 0.747
+            "price": 0.745
           },
           "12": {
             "occupancy": 0.916,
@@ -2023,19 +1864,19 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.27,
-            "price": 0.477
+            "price": 0.475
           },
           "2": {
             "occupancy": 0.339,
-            "price": 0.527
+            "price": 0.525
           },
           "3": {
             "occupancy": 0.351,
-            "price": 0.535
+            "price": 0.533
           },
           "4": {
             "occupancy": 0.786,
-            "price": 0.847
+            "price": 0.846
           },
           "5": {
             "occupancy": 0.95,
@@ -2047,11 +1888,11 @@ export const MARKET_PARIS = {
           },
           "7": {
             "occupancy": 2.502,
-            "price": 2.075
+            "price": 2.08
           },
           "8": {
             "occupancy": 3.401,
-            "price": 2.719
+            "price": 2.726
           },
           "9": {
             "occupancy": 0.877,
@@ -2059,333 +1900,68 @@ export const MARKET_PARIS = {
           },
           "10": {
             "occupancy": 0.633,
-            "price": 0.737
+            "price": 0.736
           },
           "11": {
             "occupancy": 0.338,
-            "price": 0.526
+            "price": 0.524
           },
           "12": {
             "occupancy": 0.546,
-            "price": 0.675
+            "price": 0.674
           }
         }
       },
-      "FRH0": {
+      "FRI3": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.279,
-            "price": 0.484
+            "occupancy": 0.286,
+            "price": 0.487
           },
           "2": {
-            "occupancy": 0.367,
-            "price": 0.547
+            "occupancy": 0.379,
+            "price": 0.554
           },
           "3": {
-            "occupancy": 0.37,
-            "price": 0.549
+            "occupancy": 0.4,
+            "price": 0.569
           },
           "4": {
-            "occupancy": 0.95,
-            "price": 0.964
+            "occupancy": 0.969,
+            "price": 0.978
           },
           "5": {
-            "occupancy": 1.087,
-            "price": 1.062
+            "occupancy": 1.083,
+            "price": 1.06
           },
           "6": {
-            "occupancy": 1.06,
-            "price": 1.043
+            "occupancy": 0.986,
+            "price": 0.99
           },
           "7": {
-            "occupancy": 2.28,
-            "price": 1.916
+            "occupancy": 2.336,
+            "price": 1.961
           },
           "8": {
-            "occupancy": 3.018,
-            "price": 2.445
+            "occupancy": 3.125,
+            "price": 2.528
           },
           "9": {
-            "occupancy": 0.908,
-            "price": 0.934
+            "occupancy": 0.808,
+            "price": 0.862
           },
           "10": {
-            "occupancy": 0.712,
-            "price": 0.794
+            "occupancy": 0.679,
+            "price": 0.769
           },
           "11": {
-            "occupancy": 0.36,
-            "price": 0.542
+            "occupancy": 0.385,
+            "price": 0.558
           },
           "12": {
-            "occupancy": 0.61,
-            "price": 0.721
-          }
-        }
-      },
-      "FRF3": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.649,
-            "price": 0.749
-          },
-          "2": {
-            "occupancy": 0.962,
-            "price": 0.973
-          },
-          "3": {
-            "occupancy": 0.552,
-            "price": 0.679
-          },
-          "4": {
-            "occupancy": 0.966,
-            "price": 0.976
-          },
-          "5": {
-            "occupancy": 1.041,
-            "price": 1.029
-          },
-          "6": {
-            "occupancy": 0.991,
-            "price": 0.994
-          },
-          "7": {
-            "occupancy": 1.442,
-            "price": 1.316
-          },
-          "8": {
-            "occupancy": 1.749,
-            "price": 1.536
-          },
-          "9": {
-            "occupancy": 0.796,
-            "price": 0.854
-          },
-          "10": {
-            "occupancy": 0.91,
-            "price": 0.936
-          },
-          "11": {
-            "occupancy": 0.581,
-            "price": 0.7
-          },
-          "12": {
-            "occupancy": 1.361,
-            "price": 1.258
-          }
-        }
-      },
-      "FRE2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.444,
-            "price": 0.602
-          },
-          "2": {
-            "occupancy": 0.532,
-            "price": 0.665
-          },
-          "3": {
-            "occupancy": 0.536,
-            "price": 0.668
-          },
-          "4": {
-            "occupancy": 1.188,
-            "price": 1.135
-          },
-          "5": {
-            "occupancy": 1.249,
-            "price": 1.178
-          },
-          "6": {
-            "occupancy": 1.11,
-            "price": 1.079
-          },
-          "7": {
-            "occupancy": 1.645,
-            "price": 1.462
-          },
-          "8": {
-            "occupancy": 1.934,
-            "price": 1.669
-          },
-          "9": {
-            "occupancy": 0.914,
-            "price": 0.938
-          },
-          "10": {
-            "occupancy": 0.944,
-            "price": 0.96
-          },
-          "11": {
-            "occupancy": 0.596,
-            "price": 0.711
-          },
-          "12": {
-            "occupancy": 0.906,
-            "price": 0.933
-          }
-        }
-      },
-      "FRJ2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.646,
-            "price": 0.747
-          },
-          "2": {
-            "occupancy": 1.095,
-            "price": 1.068
-          },
-          "3": {
-            "occupancy": 0.668,
-            "price": 0.762
-          },
-          "4": {
-            "occupancy": 0.724,
-            "price": 0.802
-          },
-          "5": {
-            "occupancy": 0.837,
-            "price": 0.883
-          },
-          "6": {
-            "occupancy": 0.822,
-            "price": 0.873
-          },
-          "7": {
-            "occupancy": 1.783,
-            "price": 1.561
-          },
-          "8": {
-            "occupancy": 2.504,
-            "price": 2.077
-          },
-          "9": {
-            "occupancy": 0.731,
-            "price": 0.807
-          },
-          "10": {
-            "occupancy": 0.732,
-            "price": 0.808
-          },
-          "11": {
-            "occupancy": 0.458,
-            "price": 0.612
-          },
-          "12": {
-            "occupancy": 1.0,
-            "price": 1.0
-          }
-        }
-      },
-      "FRF1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.421,
-            "price": 0.585
-          },
-          "2": {
-            "occupancy": 0.449,
-            "price": 0.605
-          },
-          "3": {
-            "occupancy": 0.472,
-            "price": 0.622
-          },
-          "4": {
-            "occupancy": 1.004,
-            "price": 1.003
-          },
-          "5": {
-            "occupancy": 1.029,
-            "price": 1.021
-          },
-          "6": {
-            "occupancy": 0.995,
-            "price": 0.996
-          },
-          "7": {
-            "occupancy": 1.357,
-            "price": 1.256
-          },
-          "8": {
-            "occupancy": 1.542,
-            "price": 1.388
-          },
-          "9": {
-            "occupancy": 0.859,
-            "price": 0.899
-          },
-          "10": {
-            "occupancy": 1.022,
-            "price": 1.016
-          },
-          "11": {
-            "occupancy": 0.782,
-            "price": 0.844
-          },
-          "12": {
-            "occupancy": 2.068,
-            "price": 1.765
-          }
-        }
-      },
-      "FRY1": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 1.61,
-            "price": 1.437
-          },
-          "2": {
-            "occupancy": 1.734,
-            "price": 1.526
-          },
-          "3": {
-            "occupancy": 1.486,
-            "price": 1.348
-          },
-          "4": {
-            "occupancy": 1.371,
-            "price": 1.266
-          },
-          "5": {
-            "occupancy": 0.626,
-            "price": 0.732
-          },
-          "6": {
-            "occupancy": 0.514,
-            "price": 0.652
-          },
-          "7": {
-            "occupancy": 1.023,
-            "price": 1.016
-          },
-          "8": {
-            "occupancy": 0.922,
-            "price": 0.944
-          },
-          "9": {
-            "occupancy": 0.266,
-            "price": 0.474
-          },
-          "10": {
-            "occupancy": 0.461,
-            "price": 0.614
-          },
-          "11": {
-            "occupancy": 0.708,
-            "price": 0.791
-          },
-          "12": {
-            "occupancy": 1.279,
-            "price": 1.2
+            "occupancy": 0.566,
+            "price": 0.688
           }
         }
       },
@@ -2394,7 +1970,7 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.73,
-            "price": 0.807
+            "price": 0.806
           },
           "2": {
             "occupancy": 0.957,
@@ -2410,7 +1986,7 @@ export const MARKET_PARIS = {
           },
           "5": {
             "occupancy": 0.789,
-            "price": 0.849
+            "price": 0.848
           },
           "6": {
             "occupancy": 0.749,
@@ -2418,19 +1994,19 @@ export const MARKET_PARIS = {
           },
           "7": {
             "occupancy": 1.197,
-            "price": 1.141
+            "price": 1.142
           },
           "8": {
             "occupancy": 1.489,
-            "price": 1.35
+            "price": 1.352
           },
           "9": {
             "occupancy": 0.924,
-            "price": 0.946
+            "price": 0.945
           },
           "10": {
             "occupancy": 1.254,
-            "price": 1.182
+            "price": 1.183
           },
           "11": {
             "occupancy": 1.018,
@@ -2442,56 +2018,374 @@ export const MARKET_PARIS = {
           }
         }
       },
-      "FRI3": {
+      "FRD1": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.286,
-            "price": 0.489
+            "occupancy": 0.267,
+            "price": 0.473
           },
           "2": {
-            "occupancy": 0.379,
-            "price": 0.555
+            "occupancy": 0.394,
+            "price": 0.564
           },
           "3": {
-            "occupancy": 0.4,
-            "price": 0.57
+            "occupancy": 0.37,
+            "price": 0.547
           },
           "4": {
-            "occupancy": 0.969,
-            "price": 0.978
+            "occupancy": 1.064,
+            "price": 1.046
           },
           "5": {
-            "occupancy": 1.083,
-            "price": 1.059
+            "occupancy": 1.246,
+            "price": 1.177
           },
           "6": {
-            "occupancy": 0.986,
-            "price": 0.99
+            "occupancy": 1.136,
+            "price": 1.098
           },
           "7": {
-            "occupancy": 2.336,
-            "price": 1.957
+            "occupancy": 2.188,
+            "price": 1.854
           },
           "8": {
-            "occupancy": 3.125,
-            "price": 2.521
+            "occupancy": 2.639,
+            "price": 2.178
           },
           "9": {
-            "occupancy": 0.808,
-            "price": 0.863
+            "occupancy": 0.841,
+            "price": 0.886
           },
           "10": {
-            "occupancy": 0.679,
-            "price": 0.77
+            "occupancy": 0.781,
+            "price": 0.843
           },
           "11": {
-            "occupancy": 0.385,
-            "price": 0.56
+            "occupancy": 0.411,
+            "price": 0.577
           },
           "12": {
-            "occupancy": 0.566,
-            "price": 0.689
+            "occupancy": 0.665,
+            "price": 0.759
+          }
+        }
+      },
+      "FRG0": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.347,
+            "price": 0.53
+          },
+          "2": {
+            "occupancy": 0.41,
+            "price": 0.576
+          },
+          "3": {
+            "occupancy": 0.429,
+            "price": 0.589
+          },
+          "4": {
+            "occupancy": 0.933,
+            "price": 0.952
+          },
+          "5": {
+            "occupancy": 1.157,
+            "price": 1.113
+          },
+          "6": {
+            "occupancy": 1.127,
+            "price": 1.091
+          },
+          "7": {
+            "occupancy": 2.101,
+            "price": 1.792
+          },
+          "8": {
+            "occupancy": 2.766,
+            "price": 2.27
+          },
+          "9": {
+            "occupancy": 0.831,
+            "price": 0.878
+          },
+          "10": {
+            "occupancy": 0.791,
+            "price": 0.85
+          },
+          "11": {
+            "occupancy": 0.466,
+            "price": 0.616
+          },
+          "12": {
+            "occupancy": 0.642,
+            "price": 0.743
+          }
+        }
+      },
+      "FRK2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 1.138,
+            "price": 1.099
+          },
+          "2": {
+            "occupancy": 1.679,
+            "price": 1.488
+          },
+          "3": {
+            "occupancy": 1.097,
+            "price": 1.07
+          },
+          "4": {
+            "occupancy": 0.72,
+            "price": 0.799
+          },
+          "5": {
+            "occupancy": 0.643,
+            "price": 0.743
+          },
+          "6": {
+            "occupancy": 0.761,
+            "price": 0.828
+          },
+          "7": {
+            "occupancy": 1.422,
+            "price": 1.303
+          },
+          "8": {
+            "occupancy": 1.761,
+            "price": 1.547
+          },
+          "9": {
+            "occupancy": 0.603,
+            "price": 0.715
+          },
+          "10": {
+            "occupancy": 0.534,
+            "price": 0.665
+          },
+          "11": {
+            "occupancy": 0.395,
+            "price": 0.565
+          },
+          "12": {
+            "occupancy": 1.247,
+            "price": 1.178
+          }
+        }
+      },
+      "FRF2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.47,
+            "price": 0.619
+          },
+          "2": {
+            "occupancy": 0.531,
+            "price": 0.663
+          },
+          "3": {
+            "occupancy": 0.571,
+            "price": 0.692
+          },
+          "4": {
+            "occupancy": 1.035,
+            "price": 1.025
+          },
+          "5": {
+            "occupancy": 1.247,
+            "price": 1.178
+          },
+          "6": {
+            "occupancy": 1.132,
+            "price": 1.095
+          },
+          "7": {
+            "occupancy": 1.552,
+            "price": 1.397
+          },
+          "8": {
+            "occupancy": 1.692,
+            "price": 1.498
+          },
+          "9": {
+            "occupancy": 1.012,
+            "price": 1.009
+          },
+          "10": {
+            "occupancy": 1.071,
+            "price": 1.051
+          },
+          "11": {
+            "occupancy": 0.698,
+            "price": 0.783
+          },
+          "12": {
+            "occupancy": 0.989,
+            "price": 0.992
+          }
+        }
+      },
+      "FRD2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.416,
+            "price": 0.58
+          },
+          "2": {
+            "occupancy": 0.509,
+            "price": 0.647
+          },
+          "3": {
+            "occupancy": 0.516,
+            "price": 0.652
+          },
+          "4": {
+            "occupancy": 1.069,
+            "price": 1.05
+          },
+          "5": {
+            "occupancy": 1.203,
+            "price": 1.146
+          },
+          "6": {
+            "occupancy": 1.064,
+            "price": 1.046
+          },
+          "7": {
+            "occupancy": 1.868,
+            "price": 1.624
+          },
+          "8": {
+            "occupancy": 2.227,
+            "price": 1.882
+          },
+          "9": {
+            "occupancy": 0.869,
+            "price": 0.906
+          },
+          "10": {
+            "occupancy": 0.89,
+            "price": 0.921
+          },
+          "11": {
+            "occupancy": 0.572,
+            "price": 0.692
+          },
+          "12": {
+            "occupancy": 0.797,
+            "price": 0.854
+          }
+        }
+      },
+      "FRF1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.421,
+            "price": 0.584
+          },
+          "2": {
+            "occupancy": 0.449,
+            "price": 0.604
+          },
+          "3": {
+            "occupancy": 0.472,
+            "price": 0.62
+          },
+          "4": {
+            "occupancy": 1.004,
+            "price": 1.003
+          },
+          "5": {
+            "occupancy": 1.029,
+            "price": 1.021
+          },
+          "6": {
+            "occupancy": 0.995,
+            "price": 0.996
+          },
+          "7": {
+            "occupancy": 1.357,
+            "price": 1.257
+          },
+          "8": {
+            "occupancy": 1.542,
+            "price": 1.39
+          },
+          "9": {
+            "occupancy": 0.859,
+            "price": 0.899
+          },
+          "10": {
+            "occupancy": 1.022,
+            "price": 1.016
+          },
+          "11": {
+            "occupancy": 0.782,
+            "price": 0.843
+          },
+          "12": {
+            "occupancy": 2.068,
+            "price": 1.768
+          }
+        }
+      },
+      "FRI2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.394,
+            "price": 0.564
+          },
+          "2": {
+            "occupancy": 0.492,
+            "price": 0.635
+          },
+          "3": {
+            "occupancy": 0.519,
+            "price": 0.654
+          },
+          "4": {
+            "occupancy": 0.861,
+            "price": 0.9
+          },
+          "5": {
+            "occupancy": 1.084,
+            "price": 1.06
+          },
+          "6": {
+            "occupancy": 0.988,
+            "price": 0.991
+          },
+          "7": {
+            "occupancy": 1.969,
+            "price": 1.697
+          },
+          "8": {
+            "occupancy": 2.676,
+            "price": 2.205
+          },
+          "9": {
+            "occupancy": 0.85,
+            "price": 0.892
+          },
+          "10": {
+            "occupancy": 0.831,
+            "price": 0.878
+          },
+          "11": {
+            "occupancy": 0.547,
+            "price": 0.674
+          },
+          "12": {
+            "occupancy": 0.789,
+            "price": 0.848
           }
         }
       },
@@ -2500,7 +2394,7 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.551,
-            "price": 0.679
+            "price": 0.677
           },
           "2": {
             "occupancy": 0.927,
@@ -2508,7 +2402,7 @@ export const MARKET_PARIS = {
           },
           "3": {
             "occupancy": 0.556,
-            "price": 0.682
+            "price": 0.681
           },
           "4": {
             "occupancy": 0.861,
@@ -2524,11 +2418,11 @@ export const MARKET_PARIS = {
           },
           "7": {
             "occupancy": 1.759,
-            "price": 1.543
+            "price": 1.546
           },
           "8": {
             "occupancy": 2.068,
-            "price": 1.765
+            "price": 1.768
           },
           "9": {
             "occupancy": 0.784,
@@ -2536,11 +2430,11 @@ export const MARKET_PARIS = {
           },
           "10": {
             "occupancy": 0.835,
-            "price": 0.882
+            "price": 0.881
           },
           "11": {
             "occupancy": 0.538,
-            "price": 0.669
+            "price": 0.668
           },
           "12": {
             "occupancy": 1.073,
@@ -2553,15 +2447,15 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.62,
-            "price": 0.728
+            "price": 0.727
           },
           "2": {
             "occupancy": 0.7,
-            "price": 0.785
+            "price": 0.784
           },
           "3": {
             "occupancy": 0.669,
-            "price": 0.763
+            "price": 0.762
           },
           "4": {
             "occupancy": 0.927,
@@ -2581,7 +2475,7 @@ export const MARKET_PARIS = {
           },
           "8": {
             "occupancy": 1.214,
-            "price": 1.153
+            "price": 1.154
           },
           "9": {
             "occupancy": 1.046,
@@ -2593,11 +2487,117 @@ export const MARKET_PARIS = {
           },
           "11": {
             "occupancy": 1.353,
-            "price": 1.253
+            "price": 1.254
           },
           "12": {
             "occupancy": 1.187,
             "price": 1.134
+          }
+        }
+      },
+      "FRY1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 1.61,
+            "price": 1.439
+          },
+          "2": {
+            "occupancy": 1.734,
+            "price": 1.528
+          },
+          "3": {
+            "occupancy": 1.486,
+            "price": 1.349
+          },
+          "4": {
+            "occupancy": 1.371,
+            "price": 1.267
+          },
+          "5": {
+            "occupancy": 0.626,
+            "price": 0.731
+          },
+          "6": {
+            "occupancy": 0.514,
+            "price": 0.651
+          },
+          "7": {
+            "occupancy": 1.023,
+            "price": 1.017
+          },
+          "8": {
+            "occupancy": 0.922,
+            "price": 0.944
+          },
+          "9": {
+            "occupancy": 0.266,
+            "price": 0.472
+          },
+          "10": {
+            "occupancy": 0.461,
+            "price": 0.612
+          },
+          "11": {
+            "occupancy": 0.708,
+            "price": 0.79
+          },
+          "12": {
+            "occupancy": 1.279,
+            "price": 1.201
+          }
+        }
+      },
+      "FRE2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.444,
+            "price": 0.6
+          },
+          "2": {
+            "occupancy": 0.532,
+            "price": 0.664
+          },
+          "3": {
+            "occupancy": 0.536,
+            "price": 0.666
+          },
+          "4": {
+            "occupancy": 1.188,
+            "price": 1.135
+          },
+          "5": {
+            "occupancy": 1.249,
+            "price": 1.179
+          },
+          "6": {
+            "occupancy": 1.11,
+            "price": 1.079
+          },
+          "7": {
+            "occupancy": 1.645,
+            "price": 1.464
+          },
+          "8": {
+            "occupancy": 1.934,
+            "price": 1.672
+          },
+          "9": {
+            "occupancy": 0.914,
+            "price": 0.938
+          },
+          "10": {
+            "occupancy": 0.944,
+            "price": 0.96
+          },
+          "11": {
+            "occupancy": 0.596,
+            "price": 0.71
+          },
+          "12": {
+            "occupancy": 0.906,
+            "price": 0.932
           }
         }
       },
@@ -2606,19 +2606,19 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.041,
-            "price": 0.313
+            "price": 0.31
           },
           "2": {
             "occupancy": 0.056,
-            "price": 0.324
+            "price": 0.321
           },
           "3": {
             "occupancy": 0.069,
-            "price": 0.333
+            "price": 0.331
           },
           "4": {
             "occupancy": 0.625,
-            "price": 0.732
+            "price": 0.73
           },
           "5": {
             "occupancy": 0.84,
@@ -2626,84 +2626,296 @@ export const MARKET_PARIS = {
           },
           "6": {
             "occupancy": 1.574,
-            "price": 1.411
+            "price": 1.413
           },
           "7": {
             "occupancy": 2.952,
-            "price": 2.398
+            "price": 2.403
           },
           "8": {
             "occupancy": 3.48,
-            "price": 2.776
+            "price": 2.783
           },
           "9": {
             "occupancy": 1.489,
-            "price": 1.35
+            "price": 1.352
           },
           "10": {
             "occupancy": 0.715,
-            "price": 0.796
+            "price": 0.795
           },
           "11": {
             "occupancy": 0.068,
-            "price": 0.333
+            "price": 0.33
           },
           "12": {
             "occupancy": 0.091,
-            "price": 0.349
+            "price": 0.346
           }
         }
       },
-      "FRF2": {
+      "FRJ1": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.47,
-            "price": 0.621
+            "occupancy": 0.342,
+            "price": 0.527
           },
           "2": {
-            "occupancy": 0.531,
-            "price": 0.664
+            "occupancy": 0.453,
+            "price": 0.607
           },
           "3": {
-            "occupancy": 0.571,
-            "price": 0.693
+            "occupancy": 0.374,
+            "price": 0.55
           },
           "4": {
-            "occupancy": 1.035,
-            "price": 1.025
+            "occupancy": 0.763,
+            "price": 0.83
           },
           "5": {
-            "occupancy": 1.247,
-            "price": 1.177
+            "occupancy": 0.878,
+            "price": 0.912
           },
           "6": {
-            "occupancy": 1.132,
-            "price": 1.095
+            "occupancy": 0.984,
+            "price": 0.988
           },
           "7": {
-            "occupancy": 1.552,
-            "price": 1.395
+            "occupancy": 2.404,
+            "price": 2.009
           },
           "8": {
-            "occupancy": 1.692,
-            "price": 1.495
+            "occupancy": 3.322,
+            "price": 2.67
           },
           "9": {
-            "occupancy": 1.012,
-            "price": 1.009
+            "occupancy": 0.82,
+            "price": 0.871
           },
           "10": {
-            "occupancy": 1.071,
-            "price": 1.051
+            "occupancy": 0.647,
+            "price": 0.746
           },
           "11": {
-            "occupancy": 0.698,
-            "price": 0.784
+            "occupancy": 0.343,
+            "price": 0.528
           },
           "12": {
-            "occupancy": 0.989,
-            "price": 0.992
+            "occupancy": 0.672,
+            "price": 0.764
+          }
+        }
+      },
+      "FRF3": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.649,
+            "price": 0.748
+          },
+          "2": {
+            "occupancy": 0.962,
+            "price": 0.973
+          },
+          "3": {
+            "occupancy": 0.552,
+            "price": 0.678
+          },
+          "4": {
+            "occupancy": 0.966,
+            "price": 0.976
+          },
+          "5": {
+            "occupancy": 1.041,
+            "price": 1.029
+          },
+          "6": {
+            "occupancy": 0.991,
+            "price": 0.994
+          },
+          "7": {
+            "occupancy": 1.442,
+            "price": 1.318
+          },
+          "8": {
+            "occupancy": 1.749,
+            "price": 1.539
+          },
+          "9": {
+            "occupancy": 0.796,
+            "price": 0.853
+          },
+          "10": {
+            "occupancy": 0.91,
+            "price": 0.935
+          },
+          "11": {
+            "occupancy": 0.581,
+            "price": 0.699
+          },
+          "12": {
+            "occupancy": 1.361,
+            "price": 1.26
+          }
+        }
+      },
+      "FRJ2": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.646,
+            "price": 0.745
+          },
+          "2": {
+            "occupancy": 1.095,
+            "price": 1.068
+          },
+          "3": {
+            "occupancy": 0.668,
+            "price": 0.761
+          },
+          "4": {
+            "occupancy": 0.724,
+            "price": 0.802
+          },
+          "5": {
+            "occupancy": 0.837,
+            "price": 0.883
+          },
+          "6": {
+            "occupancy": 0.822,
+            "price": 0.872
+          },
+          "7": {
+            "occupancy": 1.783,
+            "price": 1.563
+          },
+          "8": {
+            "occupancy": 2.504,
+            "price": 2.081
+          },
+          "9": {
+            "occupancy": 0.731,
+            "price": 0.807
+          },
+          "10": {
+            "occupancy": 0.732,
+            "price": 0.807
+          },
+          "11": {
+            "occupancy": 0.458,
+            "price": 0.61
+          },
+          "12": {
+            "occupancy": 1.0,
+            "price": 1.0
+          }
+        }
+      },
+      "FRC1": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.464,
+            "price": 0.615
+          },
+          "2": {
+            "occupancy": 0.522,
+            "price": 0.656
+          },
+          "3": {
+            "occupancy": 0.537,
+            "price": 0.667
+          },
+          "4": {
+            "occupancy": 0.982,
+            "price": 0.987
+          },
+          "5": {
+            "occupancy": 1.245,
+            "price": 1.176
+          },
+          "6": {
+            "occupancy": 1.108,
+            "price": 1.078
+          },
+          "7": {
+            "occupancy": 1.727,
+            "price": 1.523
+          },
+          "8": {
+            "occupancy": 1.956,
+            "price": 1.687
+          },
+          "9": {
+            "occupancy": 0.993,
+            "price": 0.995
+          },
+          "10": {
+            "occupancy": 0.954,
+            "price": 0.967
+          },
+          "11": {
+            "occupancy": 0.656,
+            "price": 0.753
+          },
+          "12": {
+            "occupancy": 0.856,
+            "price": 0.896
+          }
+        }
+      },
+      "FRY4": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.913,
+            "price": 0.937
+          },
+          "2": {
+            "occupancy": 0.758,
+            "price": 0.826
+          },
+          "3": {
+            "occupancy": 0.738,
+            "price": 0.812
+          },
+          "4": {
+            "occupancy": 0.882,
+            "price": 0.915
+          },
+          "5": {
+            "occupancy": 0.87,
+            "price": 0.907
+          },
+          "6": {
+            "occupancy": 0.609,
+            "price": 0.719
+          },
+          "7": {
+            "occupancy": 1.245,
+            "price": 1.176
+          },
+          "8": {
+            "occupancy": 1.149,
+            "price": 1.107
+          },
+          "9": {
+            "occupancy": 0.957,
+            "price": 0.969
+          },
+          "10": {
+            "occupancy": 1.424,
+            "price": 1.305
+          },
+          "11": {
+            "occupancy": 1.304,
+            "price": 1.219
+          },
+          "12": {
+            "occupancy": 1.15,
+            "price": 1.108
           }
         }
       },
@@ -2712,15 +2924,15 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.719,
-            "price": 0.799
+            "price": 0.798
           },
           "2": {
             "occupancy": 0.682,
-            "price": 0.772
+            "price": 0.771
           },
           "3": {
             "occupancy": 0.829,
-            "price": 0.878
+            "price": 0.877
           },
           "4": {
             "occupancy": 1.187,
@@ -2732,7 +2944,7 @@ export const MARKET_PARIS = {
           },
           "6": {
             "occupancy": 1.277,
-            "price": 1.198
+            "price": 1.199
           },
           "7": {
             "occupancy": 1.234,
@@ -2748,7 +2960,7 @@ export const MARKET_PARIS = {
           },
           "10": {
             "occupancy": 1.118,
-            "price": 1.084
+            "price": 1.085
           },
           "11": {
             "occupancy": 0.777,
@@ -2760,215 +2972,109 @@ export const MARKET_PARIS = {
           }
         }
       },
-      "FRD1": {
+      "FRK1": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.267,
-            "price": 0.475
+            "occupancy": 0.547,
+            "price": 0.674
           },
           "2": {
-            "occupancy": 0.394,
-            "price": 0.566
+            "occupancy": 1.09,
+            "price": 1.065
           },
           "3": {
-            "occupancy": 0.37,
-            "price": 0.549
+            "occupancy": 0.52,
+            "price": 0.655
           },
           "4": {
-            "occupancy": 1.064,
-            "price": 1.046
+            "occupancy": 0.848,
+            "price": 0.891
           },
           "5": {
-            "occupancy": 1.246,
-            "price": 1.176
+            "occupancy": 1.046,
+            "price": 1.033
           },
           "6": {
-            "occupancy": 1.136,
-            "price": 1.097
+            "occupancy": 0.839,
+            "price": 0.884
           },
           "7": {
-            "occupancy": 2.188,
-            "price": 1.851
+            "occupancy": 1.758,
+            "price": 1.545
           },
           "8": {
-            "occupancy": 2.639,
-            "price": 2.174
+            "occupancy": 2.45,
+            "price": 2.043
           },
           "9": {
-            "occupancy": 0.841,
-            "price": 0.886
+            "occupancy": 0.711,
+            "price": 0.792
           },
           "10": {
-            "occupancy": 0.781,
-            "price": 0.843
+            "occupancy": 0.768,
+            "price": 0.833
           },
           "11": {
-            "occupancy": 0.411,
+            "occupancy": 0.452,
+            "price": 0.606
+          },
+          "12": {
+            "occupancy": 0.972,
+            "price": 0.98
+          }
+        }
+      },
+      "FRB0": {
+        "year": "2025",
+        "months": {
+          "1": {
+            "occupancy": 0.413,
             "price": 0.578
           },
-          "12": {
-            "occupancy": 0.665,
-            "price": 0.76
-          }
-        }
-      },
-      "FRD2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.416,
-            "price": 0.582
-          },
           "2": {
-            "occupancy": 0.509,
-            "price": 0.648
+            "occupancy": 0.504,
+            "price": 0.643
           },
           "3": {
-            "occupancy": 0.516,
-            "price": 0.653
+            "occupancy": 0.532,
+            "price": 0.664
           },
           "4": {
-            "occupancy": 1.069,
-            "price": 1.049
+            "occupancy": 1.137,
+            "price": 1.099
           },
           "5": {
-            "occupancy": 1.203,
-            "price": 1.145
+            "occupancy": 1.296,
+            "price": 1.213
           },
           "6": {
-            "occupancy": 1.064,
-            "price": 1.046
+            "occupancy": 1.088,
+            "price": 1.063
           },
           "7": {
-            "occupancy": 1.868,
-            "price": 1.621
+            "occupancy": 1.692,
+            "price": 1.498
           },
           "8": {
-            "occupancy": 2.227,
-            "price": 1.879
+            "occupancy": 2.022,
+            "price": 1.735
           },
           "9": {
-            "occupancy": 0.869,
-            "price": 0.906
+            "occupancy": 0.906,
+            "price": 0.932
           },
           "10": {
-            "occupancy": 0.89,
-            "price": 0.921
+            "occupancy": 0.984,
+            "price": 0.988
           },
           "11": {
-            "occupancy": 0.572,
-            "price": 0.694
+            "occupancy": 0.59,
+            "price": 0.705
           },
           "12": {
-            "occupancy": 0.797,
-            "price": 0.855
-          }
-        }
-      },
-      "FRY2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 1.515,
-            "price": 1.369
-          },
-          "2": {
-            "occupancy": 1.703,
-            "price": 1.503
-          },
-          "3": {
-            "occupancy": 1.396,
-            "price": 1.284
-          },
-          "4": {
-            "occupancy": 1.325,
-            "price": 1.233
-          },
-          "5": {
-            "occupancy": 0.603,
-            "price": 0.716
-          },
-          "6": {
-            "occupancy": 0.442,
-            "price": 0.6
-          },
-          "7": {
-            "occupancy": 1.1,
-            "price": 1.072
-          },
-          "8": {
-            "occupancy": 1.061,
-            "price": 1.044
-          },
-          "9": {
-            "occupancy": 0.282,
-            "price": 0.486
-          },
-          "10": {
-            "occupancy": 0.559,
-            "price": 0.684
-          },
-          "11": {
-            "occupancy": 0.704,
-            "price": 0.788
-          },
-          "12": {
-            "occupancy": 1.31,
-            "price": 1.222
-          }
-        }
-      },
-      "FRI2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.394,
-            "price": 0.566
-          },
-          "2": {
-            "occupancy": 0.492,
-            "price": 0.636
-          },
-          "3": {
-            "occupancy": 0.519,
-            "price": 0.656
-          },
-          "4": {
-            "occupancy": 0.861,
-            "price": 0.9
-          },
-          "5": {
-            "occupancy": 1.084,
-            "price": 1.06
-          },
-          "6": {
-            "occupancy": 0.988,
-            "price": 0.991
-          },
-          "7": {
-            "occupancy": 1.969,
-            "price": 1.694
-          },
-          "8": {
-            "occupancy": 2.676,
-            "price": 2.2
-          },
-          "9": {
-            "occupancy": 0.85,
-            "price": 0.893
-          },
-          "10": {
-            "occupancy": 0.831,
-            "price": 0.879
-          },
-          "11": {
-            "occupancy": 0.547,
-            "price": 0.676
-          },
-          "12": {
-            "occupancy": 0.789,
-            "price": 0.849
+            "occupancy": 0.835,
+            "price": 0.881
           }
         }
       },
@@ -2977,15 +3083,15 @@ export const MARKET_PARIS = {
         "months": {
           "1": {
             "occupancy": 0.359,
-            "price": 0.541
+            "price": 0.539
           },
           "2": {
             "occupancy": 0.549,
-            "price": 0.677
+            "price": 0.676
           },
           "3": {
             "occupancy": 0.451,
-            "price": 0.607
+            "price": 0.605
           },
           "4": {
             "occupancy": 0.806,
@@ -2997,15 +3103,15 @@ export const MARKET_PARIS = {
           },
           "6": {
             "occupancy": 1.275,
-            "price": 1.197
+            "price": 1.198
           },
           "7": {
             "occupancy": 2.296,
-            "price": 1.928
+            "price": 1.932
           },
           "8": {
             "occupancy": 2.718,
-            "price": 2.23
+            "price": 2.235
           },
           "9": {
             "occupancy": 1.027,
@@ -3017,170 +3123,64 @@ export const MARKET_PARIS = {
           },
           "11": {
             "occupancy": 0.293,
-            "price": 0.494
+            "price": 0.492
           },
           "12": {
             "occupancy": 0.537,
-            "price": 0.668
+            "price": 0.667
           }
         }
       },
-      "FRC1": {
+      "FRH0": {
         "year": "2025",
         "months": {
           "1": {
-            "occupancy": 0.464,
-            "price": 0.616
+            "occupancy": 0.279,
+            "price": 0.482
           },
           "2": {
-            "occupancy": 0.522,
-            "price": 0.658
+            "occupancy": 0.367,
+            "price": 0.545
           },
           "3": {
-            "occupancy": 0.537,
-            "price": 0.668
+            "occupancy": 0.37,
+            "price": 0.547
           },
           "4": {
-            "occupancy": 0.982,
-            "price": 0.987
+            "occupancy": 0.95,
+            "price": 0.964
           },
           "5": {
-            "occupancy": 1.245,
-            "price": 1.175
+            "occupancy": 1.087,
+            "price": 1.063
           },
           "6": {
-            "occupancy": 1.108,
-            "price": 1.077
+            "occupancy": 1.06,
+            "price": 1.043
           },
           "7": {
-            "occupancy": 1.727,
-            "price": 1.521
+            "occupancy": 2.28,
+            "price": 1.92
           },
           "8": {
-            "occupancy": 1.956,
-            "price": 1.684
+            "occupancy": 3.018,
+            "price": 2.451
           },
           "9": {
-            "occupancy": 0.993,
-            "price": 0.995
+            "occupancy": 0.908,
+            "price": 0.934
           },
           "10": {
-            "occupancy": 0.954,
-            "price": 0.967
+            "occupancy": 0.712,
+            "price": 0.793
           },
           "11": {
-            "occupancy": 0.656,
-            "price": 0.754
+            "occupancy": 0.36,
+            "price": 0.54
           },
           "12": {
-            "occupancy": 0.856,
-            "price": 0.897
-          }
-        }
-      },
-      "FRK2": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 1.138,
-            "price": 1.099
-          },
-          "2": {
-            "occupancy": 1.679,
-            "price": 1.486
-          },
-          "3": {
-            "occupancy": 1.097,
-            "price": 1.069
-          },
-          "4": {
-            "occupancy": 0.72,
-            "price": 0.8
-          },
-          "5": {
-            "occupancy": 0.643,
-            "price": 0.744
-          },
-          "6": {
-            "occupancy": 0.761,
-            "price": 0.829
-          },
-          "7": {
-            "occupancy": 1.422,
-            "price": 1.302
-          },
-          "8": {
-            "occupancy": 1.761,
-            "price": 1.545
-          },
-          "9": {
-            "occupancy": 0.603,
-            "price": 0.716
-          },
-          "10": {
-            "occupancy": 0.534,
-            "price": 0.666
-          },
-          "11": {
-            "occupancy": 0.395,
-            "price": 0.567
-          },
-          "12": {
-            "occupancy": 1.247,
-            "price": 1.177
-          }
-        }
-      },
-      "FRG0": {
-        "year": "2025",
-        "months": {
-          "1": {
-            "occupancy": 0.347,
-            "price": 0.532
-          },
-          "2": {
-            "occupancy": 0.41,
-            "price": 0.578
-          },
-          "3": {
-            "occupancy": 0.429,
-            "price": 0.591
-          },
-          "4": {
-            "occupancy": 0.933,
-            "price": 0.952
-          },
-          "5": {
-            "occupancy": 1.157,
-            "price": 1.112
-          },
-          "6": {
-            "occupancy": 1.127,
-            "price": 1.091
-          },
-          "7": {
-            "occupancy": 2.101,
-            "price": 1.788
-          },
-          "8": {
-            "occupancy": 2.766,
-            "price": 2.264
-          },
-          "9": {
-            "occupancy": 0.831,
-            "price": 0.879
-          },
-          "10": {
-            "occupancy": 0.791,
-            "price": 0.85
-          },
-          "11": {
-            "occupancy": 0.466,
-            "price": 0.618
-          },
-          "12": {
-            "occupancy": 0.642,
-            "price": 0.744
+            "occupancy": 0.61,
+            "price": 0.72
           }
         }
       }
@@ -4526,7 +4526,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 67.8,
+        "modelPrice": 67.7,
         "seasonality": {
           "1": {
             "occupancy": 0.796,
@@ -5219,7 +5219,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 55.6,
+        "modelPrice": 55.5,
         "seasonality": {
           "1": {
             "occupancy": 0.905,
@@ -6101,7 +6101,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 123.5,
+        "modelPrice": 123.6,
         "seasonality": {
           "1": {
             "occupancy": 0.837,
@@ -6164,7 +6164,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 146.7,
+        "modelPrice": 146.8,
         "seasonality": {
           "1": {
             "occupancy": 0.834,
@@ -6290,7 +6290,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 154.6,
+        "modelPrice": 154.7,
         "seasonality": {
           "1": {
             "occupancy": 0.813,
@@ -6353,7 +6353,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 138.2,
+        "modelPrice": 138.3,
         "seasonality": {
           "1": {
             "occupancy": 0.84,
@@ -6416,7 +6416,7 @@ export const MARKET_PARIS = {
           "2025-08",
           "2026-07"
         ],
-        "modelPrice": 129.9,
+        "modelPrice": 130.0,
         "seasonality": {
           "1": {
             "occupancy": 0.802,
